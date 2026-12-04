@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v11: one 1024x1024 image summing up Friday 4 December 2026 (build11 harvest, 4 Dec ~11:55 WIB: RBI hikes 50bp to 6%, bigger than the 25bp most expected; Gaza 20,000+ tents from v10 kept).
+"""news-image-20261204 v12: one 1024x1024 image summing up Friday 4 December 2026 (build14 harvest, 4 Dec ~13:40 WIB: RBI raises FY27 GDP forecast to 7.5% + Sensex rallies; Sara cross-exam challenges amended SALN signature; Kyiv IRIS-T pledge; Kim first DPRK state visit in 4+ decades).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -53,11 +53,11 @@ LEADS = [
         headline="Kyiv mourns: flags half-mast after 3 days of strikes",
         body=("Kyiv's day of mourning: flags half-mast. 13 died "
               "in Kyiv on 2-3 Dec; 33 nationwide in 3 days. Thu: a "
-              "strike hit an Obolon mall after the all-clear: 5 dead in "
-              "Kyiv Thu, 29 hurt. Wed: German embassy, National "
-              "Opera hit. Russia claims 918 drones downed "
-              "overnight; Kyiv quiet by 02:45 EET. Berlin summoned "
-              "Moscow's envoy; Ukraine hit the Taneco refinery a 7th time."),
+              "strike hit an Obolon mall after the all-clear: 5 dead, "
+              "29 hurt. Wed: German embassy, National Opera hit. "
+              "Russia claims 918 drones downed; Kyiv quiet by 02:45 "
+              "EET. Berlin summoned Moscow's envoy, pledged more "
+              "IRIS-T missiles; Ukraine hit Taneco a 7th time."),
         why="A capital grieves in public while the war's air campaign grinds on.",
         source="Kyiv Independent; Kyiv city military administration",
         scene="kyiv",
@@ -67,9 +67,10 @@ LEADS = [
         kicker="PYONGYANG / BEIJING",
         headline="Kim Jong Un rides home at dawn, ending China state visit",
         body=("Kim crossed the border home at dawn Friday on his private train, "
-              "after leaving Tianjin Thursday. His first state visit to China "
-              "ends; KCNA: ties advanced to a 'new higher stage'. Xi-Kim talks: "
-              "Beijing, Tue 1 Dec. Wang Huning saw him off."),
+              "after leaving Tianjin Thursday. The first DPRK state visit to "
+              "China in over four decades ends; KCNA: ties advanced to a 'new "
+              "higher stage'. Xi-Kim talks: Beijing, Tue 1 Dec. Wang Huning "
+              "saw him off."),
         why="Beijing and Pyongyang publicly deepen their alliance.",
         source="Reuters via KCNA, 4 Dec",
         scene="train",
@@ -184,7 +185,7 @@ BRIEFS = [
     ("REPORTED", "N.AMERICA", "politics",
      "Epstein Files Transparency Act II reaches Trump's desk: Senate unanimous Wed after House 419-4; survivors could sue DOJ (AP)."),
     ("REPORTED", "SE ASIA", "justice",
-     "Sara Duterte testifies Fri Day 49: 'proper forum'; says P30m income figure wrong, actual P86m; cross-exam resumes 12:30 Manila; ICC resumes Fri (ANC/Reuters)."),
+     "Sara Duterte testifies Fri Day 49: says P30m income figure wrong, actual P86.67m; cross-exam: Diokno challenges signature + timing of her amended 2025 SALN, filed 26 Jun, last pre-trial day (ANC; Chronicle)."),
     ("REPORTED", "E.ASIA", "politics",
      "S. Korea Supreme Court Thu upheld ex-first lady Kim Keon Hee's 5-year bribery sentence; total term now 9 years (Reuters)."),
     ("REPORTED", "S.AMERICA", "diplomacy",
@@ -198,7 +199,7 @@ BRIEFS = [
     ("REPORTED", "GLOBAL", "climate",
      "WMO Thu: strongest El Nino since 1950 nears Dec-Jan peak; Pacific +3.6C Dec-Feb, near-100% odds through Mar 2027 (WMO)."),
     ("CONFIRMED", "S.ASIA", "economy",
-     "RBI hikes 50bp to 6% Fri, bigger than 25bp seen; Oct CPI 6.09% over ceiling (BusinessLine)."),
+     "RBI hikes 50bp to 6% Fri (5-1 vote), bigger than 25bp seen; raises FY27 GDP forecast to 7.5%, CPI seen 5.3%; Sensex +1% (RBI; IANS)."),
     ("FORECAST", "SE ASIA", "weather",
      "BMKG Fri siaga rain alert for 8 regions, Aceh to S. Papua; seed 90S may form a cyclone in 24h; seas 1.25-2.5m (BMKG)."),
     ("REPORTED", "GLOBAL", "markets",
