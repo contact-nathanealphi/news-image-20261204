@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v12: one 1024x1024 image summing up Friday 4 December 2026 (build14 harvest, 4 Dec ~13:40 WIB: RBI raises FY27 GDP forecast to 7.5% + Sensex rallies; Sara cross-exam challenges amended SALN signature; Kyiv IRIS-T pledge; Kim first DPRK state visit in 4+ decades).
+"""news-image-20261204 v14: one 1024x1024 image summing up Friday 4 December 2026 (build16 harvest, 4 Dec ~14:30 WIB: official APAC close Kospi -5.0% / Nikkei -2.7% below 60,000; Sydney peak 41.1C actual; Gaza 22,500 tents + UN chief appeal; Sverdlov explosives plant reportedly hit overnight).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -91,10 +91,10 @@ LEADS = [
 
 CARDS = [
     dict(pin=4, region="OCEANIA", field="weather", status="CONFIRMED",
-         kicker="SYDNEY", tag="39-41C",
-         headline="Warmest night in a decade",
-         body="Overnight low 25.5C, warmest since 2017. City passed 36C by 11am AEDT, west 38C+; city 39C, west 40-41C forecast. Extreme heatwave warning; total fire ban Friday.",
-         source="BOM; Weatherzone, Fri", icon="sun"),
+         kicker="SYDNEY", tag="41.1C",
+         headline="Sydney peaks at 41.1C",
+         body="Overnight low 25.5C, warmest since 2017. Fri peak: Sydney Airport 41.1C, Richmond 40.8C, Parramatta 40.1C. Extreme heatwave warning; total fire ban; cool change due Fri night.",
+         source="BOM; live reports, Fri", icon="sun"),
     dict(pin=5, region="SE ASIA", field="humanitarian", status="REPORTED",
          kicker="SUMATRA - THU COUNT, FRI SEARCH", tag="770 DEAD",
          headline="Sumatra floods: 770 dead",
@@ -105,16 +105,16 @@ CARDS = [
          headline="Chess Game 9 today 14:00Z",
          body="Sindarov (Uzbekistan) leads Gukesh (India) 5-3 after 8 games, has White; needs 2.5 pts from 6. Game 8 drawn in 41 moves. Sat is a rest day. Prize fund $2.5m.",
          source="FIDE; chessworld.net", icon="chess"),
-    dict(pin=7, region="E.ASIA", field="markets", status="REPORTED",
-         kicker="TOKYO / SEOUL - FRI", tag="-3.1%",
-         headline="Asia slides into the close",
-         body="Asia slid into Fri close: Kospi -3.1% to 5,348, Nikkei -2.1% to 60,343, Taiex -2.1%; ASX +0.5% bucked trend. OpenAI revenue miss + Nvidia testimony hit AI trade; US jobs due 13:30Z.",
-         source="AP, Fri; Reuters", icon="chart"),
+    dict(pin=7, region="E.ASIA", field="markets", status="CONFIRMED",
+         kicker="TOKYO / SEOUL - FRI CLOSE", tag="-5.0%",
+         headline="Asia reverses into a deep red close",
+         body="Kospi closed -5.0% at 5,242 after rising ~3% intraday; Nikkei -2.7% to 59,945, below 60,000. Samsung -6.1%, SoftBank -7.0%; KOSDAQ sidecar halt. ASX +0.4% bucked trend; US jobs due 13:30Z.",
+         source="Reuters; TradingKey, Fri close", icon="chart"),
     dict(pin=8, region="MIDEAST", field="humanitarian", status="REPORTED",
-         kicker="GAZA", tag="20,000+ TENTS",
+         kicker="GAZA", tag="22,500 TENTS",
          headline="Storm floods Gaza; boy drowns",
-         body="Storm since Wed: 20,000+ tents flooded/damaged, 67 sites, 4,902 families hit; boy, 5, drowned. Crews answered 558 of 3,100+ calls. Thu: 500 troops could reach Rafah in 60 days.",
-         source="Gaza Winter Emergency Cttee; Reuters Thu", icon="tent"),
+         body="Storm since Wed: 22,500 tents flooded/damaged, 67 sites, 5,000+ families; boy, 5, drowned at Khan Younis. Crews answered 558 of 3,100+ calls. UN chief Thu urged Israel to admit aid + pumps.",
+         source="Gaza media office Thu; UN", icon="tent"),
     dict(pin=9, region="W.EUROPE", field="transport", status="REPORTED",
          kicker="ITALY - GENERAL STRIKE", tag="ALL DAY",
          headline="Italy stops for strike day",
@@ -166,12 +166,12 @@ BRIEFS = [
      "Nvidia's Huang told a Senate panel Thu some chips were smuggled to China; Trump defended him Fri 01:33 IST (Senate; Inshorts)."),
     ("CONFIRMED", "E.EUROPE", "war",
      "At least 33 civilians killed across Ukraine over 3 days of attacks (officials via situ.news)."),
-    ("REPORTED", "E.EUROPE", "diplomacy",
-     "Russia summoned French + British ambassadors Thu over a purported Macron-Burnham call transcript (reported Fri)."),
+    ("REPORTED", "E.EUROPE", "war",
+     "Overnight into Fri: drones reportedly hit Russia's Sverdlov explosives plant, a GRAU arsenal + Temryuk port (ASTRA; unconfirmed)."),
     ("SCHEDULED", "N.AMERICA", "tech",
      "Trump due Fri in Phoenix to break ground on TSMC Phase 5: $265bn US chip programme, 21,000 jobs (AP)."),
     ("REPORTED", "MIDEAST", "energy",
-     "Hormuz mine claims continue Fri: Iran says tankers hit mines; CENTCOM says main routes clear, no ship confirmed (Reuters/Fars)."),
+     "Hormuz mine claims continue Fri: Iran's 5th claim in a week, no ship named; CENTCOM says main routes clear (Reuters/Fars)."),
     ("REPORTED", "S.ASIA", "politics",
      "India Parliament Thu completed delimitation + women's bills (Rajya Sabha 177-65); Lok Sabha ceiling 850 (Hindu BusinessLine)."),
     ("REPORTED", "SE ASIA", "war",
@@ -203,7 +203,7 @@ BRIEFS = [
     ("FORECAST", "SE ASIA", "weather",
      "BMKG Fri siaga rain alert for 8 regions, Aceh to S. Papua; seed 90S may form a cyclone in 24h; seas 1.25-2.5m (BMKG)."),
     ("REPORTED", "GLOBAL", "markets",
-     "Bitcoin near $51,600 Fri, a 2-year low, down from over $59,000 Wed on AI-encryption fears; Coinbase -9.9%, Strategy -15.5% Thu (AP)."),
+     "Bitcoin near $51,300 Fri, lowest since Aug 2024, down from over $59,000 Wed; Coinbase -9.9%, Strategy -15.5% Thu (AP)."),
 ]
 
 NUMBERS = [
@@ -212,7 +212,7 @@ NUMBERS = [
     ('+86-92K', 'US PAYROLLS\nEXPECTED'),
     ('5,366', 'NEPAL FLOOD\nTOLL NOW'),
     ('770', 'SUMATRA FLOOD\nDEAD (THU)'),
-    ('20,000+', 'GAZA TENTS\nFLOODED'),
+    ('22,500', 'GAZA TENTS\nFLOODED'),
 ]
 
 UTC_STRIP = [
