@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v6: one 1024x1024 image summing up Friday 4 December 2026 (build6 harvest, 4 Dec ~09:25 WIB: Kyiv lead sharpened with Thu Obolon strike + 918-drone claim, Duterte ICC brief in, Bitcoin updated).
+"""news-image-20261204 v7: one 1024x1024 image summing up Friday 4 December 2026 (build7 harvest, 4 Dec ~09:55 WIB: Duterte brief corrected to Fri double trial - VP Sara takes Senate stand Day 49, Ressa finished Thu, ICC resumes Fri Hague; v6 Kyiv/Bitcoin content kept).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -184,7 +184,7 @@ BRIEFS = [
     ("REPORTED", "N.AMERICA", "politics",
      "Epstein Files Transparency Act II reaches Trump's desk: Senate unanimous Wed after House 419-4; survivors could sue DOJ (AP)."),
     ("REPORTED", "SE ASIA", "justice",
-     "Duterte ICC trial Day 5 Fri: Nobel laureate Maria Ressa, first prosecution witness, testifies into Fri (Rappler)."),
+     "Duterte double trial Fri: VP Sara takes Senate stand Day 49; Ressa done Thu, ICC resumes Fri Hague (Reuters)."),
     ("REPORTED", "E.ASIA", "politics",
      "S. Korea Supreme Court Thu upheld ex-first lady Kim Keon Hee's 5-year bribery sentence; total term now 9 years (Reuters)."),
     ("REPORTED", "S.AMERICA", "diplomacy",
