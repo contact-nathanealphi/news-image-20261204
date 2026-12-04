@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v7: one 1024x1024 image summing up Friday 4 December 2026 (build7 harvest, 4 Dec ~09:55 WIB: Duterte brief corrected to Fri double trial - VP Sara takes Senate stand Day 49, Ressa finished Thu, ICC resumes Fri Hague; v6 Kyiv/Bitcoin content kept).
+"""news-image-20261204 v8: one 1024x1024 image summing up Friday 4 December 2026 (build8 harvest, 4 Dec ~10:30 WIB: Sara testimony substance, Riyadh Houthi debris, Kospi-led Asia rally, Bitcoin update, Kyiv Thu toll corrected to 5 dead).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -51,13 +51,13 @@ LEADS = [
         region="E.EUROPE", field="war", status="CONFIRMED",
         kicker="KYIV, UKRAINE",
         headline="Kyiv mourns: flags half-mast after 3 days of strikes",
-        body=("Friday is Kyiv's day of mourning: flags half-mast. 13 died "
-              "in Kyiv on 2-3 Dec; 33 across Ukraine in 3 days. Thu: a "
-              "strike hit an Obolon shopping centre after the all-clear, "
-              "killing 4; 20 to hospitals. Wed: German embassy, National "
-              "Opera hit. Russia claims 918 Ukrainian drones downed "
+        body=("Kyiv's day of mourning: flags half-mast. 13 died "
+              "in Kyiv on 2-3 Dec; 33 nationwide in 3 days. Thu: a "
+              "strike hit an Obolon mall after the all-clear: 5 dead in "
+              "Kyiv Thu, 29 hurt. Wed: German embassy, National "
+              "Opera hit. Russia claims 918 drones downed "
               "overnight; Kyiv quiet by 02:45 EET. Berlin summoned "
-              "Moscow's envoy, ordered IRIS-T missiles."),
+              "Moscow's envoy; Ukraine hit the Taneco refinery a 7th time."),
         why="A capital grieves in public while the war's air campaign grinds on.",
         source="Kyiv Independent; Kyiv city military administration",
         scene="kyiv",
@@ -97,7 +97,7 @@ CARDS = [
     dict(pin=5, region="SE ASIA", field="humanitarian", status="REPORTED",
          kicker="SUMATRA - THU COUNT, FRI SEARCH", tag="770 DEAD",
          headline="Sumatra floods: 770 dead",
-         body="BNPB Thu validated 770 dead, 463 missing in Aceh + N. & W. Sumatra (50 districts); ~1.1m displaced. Search continues Fri; regional toll tops 1,300 with Sri Lanka + Thailand.",
+         body="BNPB Thu validated 770 dead, 463 missing (Aceh 277, N. Sumatra 299, W. Sumatra 194; 50 districts); ~1.1m displaced, 3.3m affected. Search continues Fri; regional toll tops 1,300.",
          source="BNPB Thu briefing; Xinhua", icon="rain"),
     dict(pin=6, region="C.ASIA", field="sport", status="SCHEDULED",
          kicker="GENEVA - CHESS", tag="5-3",
@@ -105,10 +105,10 @@ CARDS = [
          body="Sindarov (Uzbekistan) leads Gukesh (India) 5-3 after 8 games, has White; needs 2.5 pts from 6. Game 8 drawn in 41 moves. Sat is a rest day. Prize fund $2.5m.",
          source="FIDE; chessworld.net", icon="chess"),
     dict(pin=7, region="E.ASIA", field="markets", status="REPORTED",
-         kicker="TOKYO / SEOUL - EARLY", tag="61,767",
-         headline="Asia shares edge up",
-         body="Nikkei 61,767 (+0.22%) early Friday; Seoul shares jumped about 3% intraday. Asia waits on US jobs data at 13:30Z.",
-         source="Market feeds; Peter Lewis briefing", icon="chart"),
+         kicker="TOKYO / SEOUL - MIDDAY", tag="+2.7%",
+         headline="Kospi leads Asia higher",
+         body="Kospi +2.7% midday Friday, tracking Wall Street chipmakers after Huang's Senate hearing; Nikkei +0.7% to a one-month top. MSCI Asia-Pacific +1.1%, a 3-week high; US jobs due 13:30Z.",
+         source="Reuters, Fri", icon="chart"),
     dict(pin=8, region="MIDEAST", field="humanitarian", status="REPORTED",
          kicker="GAZA", tag="3,100 TENTS",
          headline="Gaza storm; 500 troops readied",
@@ -135,9 +135,9 @@ CARDS = [
          body="Yas Marina: Practice 1 09:30Z, Practice 2 13:00Z Friday; 58-lap race Sunday. Antonelli already champion (won in Qatar); Mercedes took teams' title.",
          source="Formula 1 official timetable", icon="f1"),
     dict(pin=13, region="MIDEAST", field="war", status="REPORTED",
-         kicker="SAUDI BASE - THU, DISPUTED FRI", tag="4 DEAD",
-         headline="Syria navy chief killed",
-         body="Brig. Gen. Mohammed al-Saud + 3 officers died Thu at a Saudi base. Officially a training accident; AP/Reuters officials say Houthi strike. Wed: Saudi urged UN terrorist label; Russia warned against it.",
+         kicker="RIYADH - THU 01:59, REPORTED FRI", tag="4 HURT",
+         headline="Houthi debris hits Riyadh",
+         body="Debris from an intercepted Houthi missile hit a Riyadh tower Thu 01:59, injuring 4 (SPA/Reuters). Same day Gen. al-Saud + 3 officers died at a Saudi base: officially an accident; officials tell AP/Reuters it was a Houthi strike.",
          source="Reuters; AP; Al Jazeera", icon="ship"),
     dict(pin=14, region="SE ASIA", field="humanitarian", status="REPORTED",
          kicker="PAPUA, INDONESIA", tag="38+ DEAD",
@@ -184,7 +184,7 @@ BRIEFS = [
     ("REPORTED", "N.AMERICA", "politics",
      "Epstein Files Transparency Act II reaches Trump's desk: Senate unanimous Wed after House 419-4; survivors could sue DOJ (AP)."),
     ("REPORTED", "SE ASIA", "justice",
-     "Duterte double trial Fri: VP Sara takes Senate stand Day 49; Ressa done Thu, ICC resumes Fri Hague (Reuters)."),
+     "Sara Duterte testifies Fri Day 49: 'proper forum', defends SALN vs PHP817.9m claim, says senators face persecution; ICC Hague resumes Fri (Reuters/ANC)."),
     ("REPORTED", "E.ASIA", "politics",
      "S. Korea Supreme Court Thu upheld ex-first lady Kim Keon Hee's 5-year bribery sentence; total term now 9 years (Reuters)."),
     ("REPORTED", "S.AMERICA", "diplomacy",
@@ -202,7 +202,7 @@ BRIEFS = [
     ("FORECAST", "SE ASIA", "weather",
      "BMKG Fri siaga rain alert for 8 regions, Aceh to S. Papua; seed 90S may form a cyclone in 24h; seas 1.25-2.5m (BMKG)."),
     ("REPORTED", "GLOBAL", "markets",
-     "Bitcoin $52,522 Fri 02:16Z after Thu $52,000 28-month low; NSA post-quantum warning; $2.6bn+ liquidations (Finnhub)."),
+     "Bitcoin $52,358 Fri, -2.5%, extending Thu 9% plunge to a 2-year low on encryption fears; $2.6bn+ liquidations (Reuters)."),
 ]
 
 NUMBERS = [
