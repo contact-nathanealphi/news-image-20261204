@@ -55,9 +55,9 @@ LEADS = [
               "in Kyiv on 2-3 Dec; 33 nationwide in 3 days. Thu: a "
               "strike hit an Obolon mall after the all-clear: 5 dead, "
               "29 hurt. Wed: German embassy, National Opera hit. "
-              "Russia claims 918 drones downed; Kyiv quiet by 02:45 "
-              "EET. Berlin summoned Moscow's envoy, pledged more "
-              "IRIS-T missiles; Ukraine hit Taneco a 7th time."),
+              "Kyiv quiet by 02:45 EET. Berlin summoned Moscow's "
+              "envoy, pledged IRIS-T; Moscow summoned UK, French "
+              "envoys over a 'fake' transcript."),
         why="A capital grieves in public while the war's air campaign grinds on.",
         source="Kyiv Independent; Kyiv city military administration",
         scene="kyiv",
@@ -106,10 +106,10 @@ CARDS = [
          body="Sindarov (Uzbekistan) leads Gukesh (India) 5-3 after 8 games, has White; needs 2.5 pts from 6. Game 8 drawn in 41 moves. Sat is a rest day. Prize fund $2.5m.",
          source="FIDE; chessworld.net", icon="chess"),
     dict(pin=7, region="E.ASIA", field="markets", status="REPORTED",
-         kicker="TOKYO / SEOUL - LATE AM", tag="-0.8%",
-         headline="Asia rally reverses",
-         body="Asia whipsawed Fri: Kospi last -0.8% after +2.7% earlier; Nikkei -0.6% off a one-month top; MSCI -0.5%. WSJ OpenAI revenue miss triggered reversal; jobs due 13:30Z.",
-         source="Reuters, Fri update", icon="chart"),
+         kicker="TOKYO / SEOUL - FRI", tag="-3.1%",
+         headline="Asia slides into the close",
+         body="Asia slid into Fri close: Kospi -3.1% to 5,348, Nikkei -2.1% to 60,343, Taiex -2.1%; ASX +0.5% bucked trend. OpenAI revenue miss + Nvidia testimony hit AI trade; US jobs due 13:30Z.",
+         source="AP, Fri; Reuters", icon="chart"),
     dict(pin=8, region="MIDEAST", field="humanitarian", status="REPORTED",
          kicker="GAZA", tag="20,000+ TENTS",
          headline="Storm floods Gaza; boy drowns",
@@ -118,8 +118,8 @@ CARDS = [
     dict(pin=9, region="W.EUROPE", field="transport", status="REPORTED",
          kicker="ITALY - GENERAL STRIKE", tag="ALL DAY",
          headline="Italy stops for strike day",
-         body="24-hour general strike all Friday: rail out Thu 21:00-Fri 21:00, air staff 00:00-23:59. Flights protected only 07:00-10:00 + 18:00-21:00; 49 ENAC flights guaranteed.",
-         source="ENAC; ministry strike calendar", icon="crowd"),
+         body="24-hour general strike under way Fri: rail out to 21:00, air staff 00:00-23:59. 23 flights cancelled at Milan by Thu eve; ~70,000 passengers hit. Flights protected only 07:00-10:00 + 18:00-21:00.",
+         source="ENAC; AirHelp; local reports", icon="crowd"),
     dict(pin=10, region="N.AMERICA", field="economy", status="SCHEDULED",
          kicker="CANADA / USA DATA", tag="13:30Z",
          headline="Canada jobs; Michigan due",
@@ -203,7 +203,7 @@ BRIEFS = [
     ("FORECAST", "SE ASIA", "weather",
      "BMKG Fri siaga rain alert for 8 regions, Aceh to S. Papua; seed 90S may form a cyclone in 24h; seas 1.25-2.5m (BMKG)."),
     ("REPORTED", "GLOBAL", "markets",
-     "Bitcoin $51,835 Fri, -3.5%, extending Thu 9% plunge to a 2-year low on AI-encryption fears (Reuters)."),
+     "Bitcoin near $51,600 Fri, a 2-year low, down from over $59,000 Wed on AI-encryption fears; Coinbase -9.9%, Strategy -15.5% Thu (AP)."),
 ]
 
 NUMBERS = [
