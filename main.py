@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v9: one 1024x1024 image summing up Friday 4 December 2026 (build9 harvest, 4 Dec ~11:00 WIB: Asia rally reverses on OpenAI miss, Bitcoin $51,835, Sara P86m rebuttal, RBI decision due).
+"""news-image-20261204 v10: one 1024x1024 image summing up Friday 4 December 2026 (build10 harvest, 4 Dec ~11:30 WIB: Gaza tent count corrected to 20,000+ with boy drowned; RBI outcome unconfirmed at checkpoint, stays SCHEDULED).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -110,10 +110,10 @@ CARDS = [
          body="Asia whipsawed Fri: Kospi last -0.8% after +2.7% earlier; Nikkei -0.6% off a one-month top; MSCI -0.5%. WSJ OpenAI revenue miss triggered reversal; jobs due 13:30Z.",
          source="Reuters, Fri update", icon="chart"),
     dict(pin=8, region="MIDEAST", field="humanitarian", status="REPORTED",
-         kicker="GAZA", tag="3,100 TENTS",
-         headline="Gaza storm; 500 troops readied",
-         body="Storm since Wed: 3,100+ tents flooded/damaged, 4,902 families affected (Al Mezan). Thu: US-led force says 500 troops could deploy to Rafah within 60 days.",
-         source="Al Mezan Center; Reuters Thu", icon="tent"),
+         kicker="GAZA", tag="20,000+ TENTS",
+         headline="Storm floods Gaza; boy drowns",
+         body="Storm since Wed: 20,000+ tents flooded/damaged, 67 sites, 4,902 families hit; boy, 5, drowned. Crews answered 558 of 3,100+ calls. Thu: 500 troops could reach Rafah in 60 days.",
+         source="Gaza Winter Emergency Cttee; Reuters Thu", icon="tent"),
     dict(pin=9, region="W.EUROPE", field="transport", status="REPORTED",
          kicker="ITALY - GENERAL STRIKE", tag="ALL DAY",
          headline="Italy stops for strike day",
@@ -211,7 +211,7 @@ NUMBERS = [
     ('+86-92K', 'US PAYROLLS\nEXPECTED'),
     ('5,366', 'NEPAL FLOOD\nTOLL NOW'),
     ('770', 'SUMATRA FLOOD\nDEAD (THU)'),
-    ('3,100', 'GAZA TENTS\nFLOODED'),
+    ('20,000+', 'GAZA TENTS\nFLOODED'),
 ]
 
 UTC_STRIP = [
