@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v8: one 1024x1024 image summing up Friday 4 December 2026 (build8 harvest, 4 Dec ~10:30 WIB: Sara testimony substance, Riyadh Houthi debris, Kospi-led Asia rally, Bitcoin update, Kyiv Thu toll corrected to 5 dead).
+"""news-image-20261204 v9: one 1024x1024 image summing up Friday 4 December 2026 (build9 harvest, 4 Dec ~11:00 WIB: Asia rally reverses on OpenAI miss, Bitcoin $51,835, Sara P86m rebuttal, RBI decision due).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -105,10 +105,10 @@ CARDS = [
          body="Sindarov (Uzbekistan) leads Gukesh (India) 5-3 after 8 games, has White; needs 2.5 pts from 6. Game 8 drawn in 41 moves. Sat is a rest day. Prize fund $2.5m.",
          source="FIDE; chessworld.net", icon="chess"),
     dict(pin=7, region="E.ASIA", field="markets", status="REPORTED",
-         kicker="TOKYO / SEOUL - MIDDAY", tag="+2.7%",
-         headline="Kospi leads Asia higher",
-         body="Kospi +2.7% midday Friday, tracking Wall Street chipmakers after Huang's Senate hearing; Nikkei +0.7% to a one-month top. MSCI Asia-Pacific +1.1%, a 3-week high; US jobs due 13:30Z.",
-         source="Reuters, Fri", icon="chart"),
+         kicker="TOKYO / SEOUL - LATE AM", tag="-0.8%",
+         headline="Asia rally reverses",
+         body="Asia whipsawed Fri: Kospi last -0.8% after +2.7% earlier; Nikkei -0.6% off a one-month top; MSCI -0.5%. WSJ OpenAI revenue miss triggered reversal; jobs due 13:30Z.",
+         source="Reuters, Fri update", icon="chart"),
     dict(pin=8, region="MIDEAST", field="humanitarian", status="REPORTED",
          kicker="GAZA", tag="3,100 TENTS",
          headline="Gaza storm; 500 troops readied",
@@ -184,7 +184,7 @@ BRIEFS = [
     ("REPORTED", "N.AMERICA", "politics",
      "Epstein Files Transparency Act II reaches Trump's desk: Senate unanimous Wed after House 419-4; survivors could sue DOJ (AP)."),
     ("REPORTED", "SE ASIA", "justice",
-     "Sara Duterte testifies Fri Day 49: 'proper forum', defends SALN vs PHP817.9m claim, says senators face persecution; ICC Hague resumes Fri (Reuters/ANC)."),
+     "Sara Duterte testifies Fri Day 49: 'proper forum'; says P30m income figure wrong, actual P86m; cross-exam resumes 12:30 Manila; ICC resumes Fri (ANC/Reuters)."),
     ("REPORTED", "E.ASIA", "politics",
      "S. Korea Supreme Court Thu upheld ex-first lady Kim Keon Hee's 5-year bribery sentence; total term now 9 years (Reuters)."),
     ("REPORTED", "S.AMERICA", "diplomacy",
@@ -197,12 +197,12 @@ BRIEFS = [
      "UAE Wed quit the Sudan Quad, saying its ceasefire-first priorities won no consensus; Khartoum reacted Thu (Reuters)."),
     ("REPORTED", "GLOBAL", "climate",
      "WMO Thu: strongest El Nino since 1950 nears Dec-Jan peak; Pacific +3.6C Dec-Feb, near-100% odds through Mar 2027 (WMO)."),
-    ("REPORTED", "S.ASIA", "economy",
-     "ADB approves $350m package for modern, inclusive education in Bangladesh (Jagran Josh, Fri)."),
+    ("SCHEDULED", "S.ASIA", "economy",
+     "RBI due 04:30Z Fri: 25bp hike to 5.75% seen; 50bp risk; inflation over 6% ceiling (Bloomberg)."),
     ("FORECAST", "SE ASIA", "weather",
      "BMKG Fri siaga rain alert for 8 regions, Aceh to S. Papua; seed 90S may form a cyclone in 24h; seas 1.25-2.5m (BMKG)."),
     ("REPORTED", "GLOBAL", "markets",
-     "Bitcoin $52,358 Fri, -2.5%, extending Thu 9% plunge to a 2-year low on encryption fears; $2.6bn+ liquidations (Reuters)."),
+     "Bitcoin $51,835 Fri, -3.5%, extending Thu 9% plunge to a 2-year low on AI-encryption fears (Reuters)."),
 ]
 
 NUMBERS = [
