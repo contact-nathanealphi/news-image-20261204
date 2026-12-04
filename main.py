@@ -51,11 +51,10 @@ LEADS = [
         region="E.EUROPE", field="war", status="CONFIRMED",
         kicker="KYIV, UKRAINE",
         headline="Kyiv mourns: flags half-mast after 3 days of strikes",
-        body=("Friday is Kyiv's official day of mourning: flags at half-mast on "
-              "municipal buildings, entertainment banned (Mayor Klitschko). "
-              "13 civilians died in Russian attacks of 2-3 Dec; at Oazis mall, "
-              "Obolon (3 Dec) 5 died, 29 injured. No new overnight strike "
-              "reported by 02:00 EET."),
+        body=("Friday is Kyiv's day of mourning: flags half-mast, entertainment "
+              "banned (Mayor Klitschko). 13 civilians died in attacks of 2-3 Dec; "
+              "Oazis mall (3 Dec): 5 dead, 29 injured. No new overnight strike "
+              "reported by 02:45 EET. Thu: Berlin summoned Moscow's envoy."),
         why="A capital grieves in public while the war's air campaign grinds on.",
         source="Kyiv Independent; Kyiv city military administration",
         scene="kyiv",
@@ -64,10 +63,10 @@ LEADS = [
         region="E.ASIA", field="diplomacy", status="REPORTED",
         kicker="PYONGYANG / BEIJING",
         headline="Kim Jong Un rides home at dawn, ending China state visit",
-        body=("Kim crossed the border home at dawn Friday aboard his private "
-              "train, after leaving Tianjin Thursday. It ends his first state "
-              "visit to China; KCNA said ties advanced to a 'new higher stage'. "
-              "Xi-Kim talks: Beijing, Tue 1 Dec. Wang Huning saw him off."),
+        body=("Kim crossed the border home at dawn Friday on his private train, "
+              "after leaving Tianjin Thursday. His first state visit to China "
+              "ends; KCNA: ties advanced to a 'new higher stage'. Xi-Kim talks: "
+              "Beijing, Tue 1 Dec. Wang Huning saw him off."),
         why="Beijing and Pyongyang publicly deepen their alliance.",
         source="Reuters via KCNA, 4 Dec",
         scene="train",
@@ -77,9 +76,9 @@ LEADS = [
         kicker="WASHINGTON - DUE TODAY 13:30Z",
         headline="US jobs report due: +86k to +92k payrolls expected",
         body=("November jobs report lands today 13:30Z (08:30 ET). Consensus: "
-              "+86k to +92k payrolls, unemployment 4.1%, wages +0.3% m/m; "
-              "October added +165k. Last big release before the Fed decision "
-              "of 8-9 Dec (25bp hike about 92% priced). Consensus, not a result."),
+              "+86k to +92k payrolls, unemployment 4.1%, wages +0.3% m/m; Oct "
+              "added +165k. Last big release before Fed 8-9 Dec (25bp hike ~92% "
+              "priced). Consensus, not a result."),
         why="One print can move the Fed - and every market watching it.",
         source="BLS schedule; Dow Jones / Newsquawk consensus",
         scene="jobs",
@@ -89,57 +88,82 @@ LEADS = [
 CARDS = [
     dict(pin=4, region="OCEANIA", field="weather", status="CONFIRMED",
          kicker="SYDNEY", tag="35C",
-         headline="Extreme heatwave warning in force",
+         headline="Extreme heatwave warning",
          body="Warning until 14:23 AEDT Friday. 35C observed late morning; high 38C forecast; UV index extreme (11).",
          source="BOM warning via weather.com", icon="sun"),
     dict(pin=5, region="SE ASIA", field="weather", status="FORECAST",
          kicker="INDONESIA", tag="8 REGIONS",
-         headline="BMKG alerts 8 regions for very heavy rain",
+         headline="BMKG: 8 regions on rain alert",
          body="Siaga alert: Aceh, N. Sumatra, E. Java, NTT, W. & C. Kalimantan, N. Sulawesi, S. Papua. Seed 90S may form a cyclone in 24h; seas 1.25-2.5m.",
          source="BMKG via Arina.id", icon="rain"),
     dict(pin=6, region="C.ASIA", field="sport", status="SCHEDULED",
          kicker="GENEVA - CHESS", tag="5-3",
-         headline="World Championship Game 9 today, 14:00Z",
-         body="Sindarov (Uzbekistan) leads Gukesh (India) 5-3 after 8 games and has White; needs 2.5 pts from 6. Game 8 drawn in 41 moves. Prize fund $2.5m.",
+         headline="Chess Game 9 today 14:00Z",
+         body="Sindarov (Uzbekistan) leads Gukesh (India) 5-3 after 8 games, has White; needs 2.5 pts from 6. Game 8 drawn in 41 moves. Sat is a rest day. Prize fund $2.5m.",
          source="FIDE; chessworld.net", icon="chess"),
     dict(pin=7, region="E.ASIA", field="markets", status="REPORTED",
-         kicker="TOKYO - EARLY TRADE", tag="61,767",
-         headline="Nikkei edges up in early Friday trade",
-         body="Nikkei 225 at 61,767 (+0.22%) early Friday; projected open was 61,750 (+0.2%). Asia waits on US jobs data.",
-         source="Market feed; Peter Lewis briefing 06:00 HKT", icon="chart"),
+         kicker="TOKYO / SEOUL - EARLY", tag="61,767",
+         headline="Asia shares edge up",
+         body="Nikkei 61,767 (+0.22%) early Friday; Seoul shares jumped about 3% intraday. Asia waits on US jobs data at 13:30Z.",
+         source="Market feeds; Peter Lewis briefing", icon="chart"),
     dict(pin=8, region="MIDEAST", field="humanitarian", status="REPORTED",
          kicker="GAZA", tag="3,100 TENTS",
-         headline="Winter storm intensifies into Friday over Gaza",
+         headline="Storm intensifies over Gaza",
          body="Arrived Wed 2 Dec, since intensified. Al Mezan: 3,100+ tents flooded/damaged; 558 distress calls answered (18%); 67 sites damaged, 4,902 families affected.",
          source="Al Mezan Center; Ministry of Social Development", icon="tent"),
     dict(pin=9, region="W.EUROPE", field="economy", status="SCHEDULED",
          kicker="EUROZONE", tag="10:00Z",
-         headline="October retail sales due 10:00Z",
+         headline="Retail sales due 10:00Z",
          body="Eurozone retail sales expected +0.2% y/y; Italy month-on-month also due today.",
          source="Economic calendar", icon="cart"),
     dict(pin=10, region="N.AMERICA", field="economy", status="SCHEDULED",
-         kicker="CANADA", tag="13:30Z",
-         headline="November jobs survey due 13:30Z",
-         body="Expected +20k jobs; unemployment seen 6.6%, from 6.7%.",
-         source="Economic calendar", icon="brief"),
-    dict(pin=11, region="N.AMERICA", field="economy", status="SCHEDULED",
-         kicker="USA", tag="15:00Z",
-         headline="Michigan sentiment due 15:00Z",
-         body="Preliminary December sentiment expected about 52.6-53, vs 51.5 prior. Canada Ivey PMI same slot (est. 58).",
+         kicker="CANADA / USA DATA", tag="13:30Z",
+         headline="Canada jobs; Michigan due",
+         body="Canada Nov jobs expected +20k, unemployment 6.6%. Michigan Dec sentiment seen 52.6-53 vs 51.5; Canada Ivey PMI est. 58.",
          source="Economic calendar", icon="gauge"),
-    dict(pin=12, region="S.ASIA", field="culture", status="REPORTED",
+    dict(pin=11, region="S.ASIA", field="culture", status="REPORTED",
          kicker="NEW DELHI", tag="108 DAYS",
-         headline="India Biennale 2026 opens today",
+         headline="India Biennale opens today",
          body="108-day art & architecture festival 'Tat Tvam Asi', 4 Dec-21 Mar 2027. Main venue Purana Qila; target 5 million visitors; 1-day pass Rs100.",
          source="PIB / Ministry of Culture", icon="arch"),
+    dict(pin=12, region="MIDEAST", field="sport", status="SCHEDULED",
+         kicker="ABU DHABI - F1 FINALE", tag="FP1 09:30Z",
+         headline="F1 finale weekend opens",
+         body="Yas Marina: Practice 1 09:30Z, Practice 2 13:00Z Friday; 58-lap race Sunday. Antonelli already champion (won in Qatar); Mercedes took teams' title.",
+         source="Formula 1 official timetable", icon="f1"),
+    dict(pin=13, region="MIDEAST", field="war", status="REPORTED",
+         kicker="SAUDI BASE - THU, DISPUTED FRI", tag="4 DEAD",
+         headline="Syria navy chief killed",
+         body="Brig. Gen. Mohammed al-Saud + 3 officers died Thu at a Saudi naval base. Officially a training accident; officials tell AP/Reuters it was a Houthi strike. Joint probe opened.",
+         source="Reuters; AP, 3 Dec", icon="ship"),
+    dict(pin=14, region="SE ASIA", field="humanitarian", status="REPORTED",
+         kicker="PAPUA, INDONESIA", tag="38+ DEAD",
+         headline="Papua toll disputed",
+         body="Ministry via Amnesty: 38+ dead, 80 injured, 9,172 displaced. Rights commission: ~40. Local media: 53. Verification pending; riots began 1-2 Dec.",
+         source="Amnesty International; Reuters", icon="crowd"),
+    dict(pin=15, region="AFRICA", field="diplomacy", status="REPORTED",
+         kicker="ADDIS ABABA - THU VOTE", tag="APR 2027",
+         headline="Ethiopia votes Abiy president",
+         body="Lawmakers Thu approved merging head of state + government. PM Abiy Ahmed to be sworn in as president 9 Apr 2027: six-year term, one re-election allowed.",
+         source="Reuters, 3 Dec", icon="parl"),
 ]
 
 # status, region, field, text (source inside the text)
 BRIEFS = [
+    ("REPORTED", "W.EUROPE", "climate",
+     "ECB co-authored study (Thu): summer extremes cut EU output EUR112bn (0.66% GVA); EUR304bn by 2030 (Nature)."),
+    ("REPORTED", "N.AMERICA", "climate",
+     "Canada PM Carney admits Thu: 2030 climate target will be missed (on track ~25% vs 40-45% goal); new yearly indicators (AP)."),
+    ("REPORTED", "S.AMERICA", "crime",
+     "Brazil Amazon: crime groups in 423 of 773 municipalities (54.7%), up from 178 in 2023 (FBSP, Thu)."),
+    ("REPORTED", "C.ASIA", "sport",
+     "World Boxing Cup Finals, Tashkent (Thu): Uzbekistan top, 8 golds; India 12 medals, no gold (World Boxing)."),
     ("REPORTED", "N.AMERICA", "tech",
      "Trump defended Nvidia's Jensen Huang on Truth Social, stamped Fri 01:33 IST (Inshorts)."),
     ("CONFIRMED", "E.EUROPE", "war",
      "At least 33 civilians killed across Ukraine over 3 days of attacks (officials via situ.news)."),
+    ("REPORTED", "E.EUROPE", "diplomacy",
+     "Russia summoned French + British ambassadors Thu over a purported Macron-Burnham call transcript (EU Issue, reported Fri)."),
     ("FORECAST", "S.ASIA", "weather",
      "IMD: dense fog in north & northeast India; heavy rain Tamil Nadu, Puducherry, Karaikal (IMD)."),
     ("REPORTED", "S.ASIA", "education",
@@ -152,52 +176,59 @@ BRIEFS = [
      "15 die after spurious liquor in Odisha, reported Fri (The Hindu)."),
     ("REPORTED", "S.ASIA", "agriculture",
      "Farmers camp outside Haryana CM office seeking higher sugarcane price (The Hindu)."),
-    ("REPORTED", "S.ASIA", "education",
-     "Bihar Board releases 2027 Class 10 & 12 exam schedules (The Hindu)."),
     ("REPORTED", "S.ASIA", "transport",
      "Air India to deploy retrofitted 787-8 on Bengaluru-London from Jan 1, announced Fri (The Hindu)."),
-    ("SCHEDULED", "C.ASIA", "sport",
-     "Saturday is a rest day in the chess match; Games 10-12 run 6-8 Dec (FIDE)."),
-    ("REPORTED", "GLOBAL", "markets",
-     "Bitcoin near two-year lows as quantum-security fears weigh, Friday briefing (Peter Lewis)."),
-    ("REPORTED", "GLOBAL", "tech",
-     "Big tech (Apple, Google, Microsoft, Amazon, OpenAI, Anthropic, Oracle) jointly urge faster post-quantum encryption (Friday briefing)."),
+    ("REPORTED", "S.ASIA", "tech",
+     "Jaishankar meets Anthropic's Tino Cuellar in New Delhi on tech collaboration (NewKerala, Fri)."),
+    ("REPORTED", "MIDEAST", "humanitarian",
+     "India hands over 11 tonnes of medicines to Lebanon (NewKerala, Fri)."),
+    ("REPORTED", "S.ASIA", "economy",
+     "RBI removes $2m threshold for forex-derivative FERR for other users (India Issue, Fri)."),
+    ("SCHEDULED", "S.ASIA", "culture",
+     "Netflix's first Pakistani series premieres globally today; barred in India (NYT via Tabla)."),
+    ("REPORTED", "S.ASIA", "tech",
+     "WhatsApp resists India SIM-binding rules; Dec 31 deadline; 500m+ users (Reuters)."),
+    ("REPORTED", "AFRICA", "humanitarian",
+     "UN chief appeals for $2.8bn against Horn of Africa famine risk (Jagran Josh, Fri)."),
+    ("REPORTED", "AFRICA", "business",
+     "Vodafone secures EUR433m EU/EIB funding for mobile + broadband in five African countries (Kenya News, Fri)."),
+    ("REPORTED", "E.ASIA", "science",
+     "KAIST researchers develop CHASE AI model to detect new risks hidden by past normal data (Korea News, Fri)."),
+    ("REPORTED", "S.ASIA", "economy",
+     "ADB approves $350m package for modern, inclusive education in Bangladesh (Jagran Josh, Fri)."),
     ("REPORTED", "S.ASIA", "economy",
      "India's private-sector growth fastest in five months in November (Friday briefing)."),
+    ("REPORTED", "GLOBAL", "markets",
+     "Bitcoin near two-year lows as quantum-security fears weigh, Friday briefing (Peter Lewis)."),
 ]
 
 NUMBERS = [
-    ("13", "DEAD IN KYIV\n2-3 DEC"),
-    ("DAWN", "KIM CROSSES\nBORDER HOME"),
-    ("+86-92K", "US PAYROLLS\nEXPECTED"),
-    ("35C", "SYDNEY LATE\nMORNING"),
-    ("5-3", "SINDAROV LEADS\nCHESS FINAL"),
-    ("3,100", "GAZA TENTS\nFLOODED"),
+    ('13', 'DEAD IN KYIV\n2-3 DEC'),
+    ('DAWN', 'KIM CROSSES\nBORDER HOME'),
+    ('+86-92K', 'US PAYROLLS\nEXPECTED'),
+    ('EUR112BN', 'EU SUMMER\nWEATHER BILL'),
+    ('38+', 'PAPUA TOLL\nDISPUTED'),
+    ('3,100', 'GAZA TENTS\nFLOODED'),
 ]
 
 UTC_STRIP = [
     ("00:00", "Kyiv mourning begins"),
     ("DAWN", "Kim crosses border"),
+    ("09:30", "F1 Practice 1"),
     ("10:00", "EU retail sales"),
     ("13:30", "US + Canada jobs"),
     ("14:00", "Chess Game 9"),
-    ("15:00", "Michigan sentiment"),
 ]
 
 DATE_CHECK_DROPPED = [
     "India delimitation bills - 3 Dec",
     "Oazis mall strike itself - 3 Dec",
-    "Gaza boy drowned - 2 Dec",
-    "Xi-Kim Beijing talks - 1 Dec",
-    "APAC Thu closes 61,675 - 3 Dec",
-    "Huang Senate grilling - 2-3 Dec",
-    "Gaza toll 74,808 - 2 Dec report",
-    "Chess 4.5-2.5 - stale score",
-]
+    "Xi-Kim talks 1 Dec; Hasina vow 1 Dec",
+    "DRDO chief 1-2 Dec; H5N1 Nov cases",
+    ]
 DATE_CHECK_NOTYET = [
     "NFP result - 13:30Z today",
     "Chess Game 9 result - tonight",
-    "APAC Fri closes; Brent settle",
 ]
 
 HOW_TO_READ = [
@@ -214,13 +245,16 @@ PINS = {
     3: (0.225, 0.38),   # Washington
     4: (0.898, 0.80),   # Sydney
     5: (0.775, 0.58),   # Indonesia
-    6: (0.502, 0.37),   # Geneva
+    6: (0.495, 0.29),   # Geneva (shifted north in v2)
     7: (0.872, 0.35),   # Tokyo
-    8: (0.602, 0.41),   # Gaza
-    9: (0.482, 0.21),   # Eurozone
-    10: (0.150, 0.10),  # Canada
-    11: (0.188, 0.22),  # Michigan
-    12: (0.685, 0.45),  # New Delhi
+    8: (0.575, 0.395),  # Gaza
+    9: (0.482, 0.19),   # Eurozone
+    10: (0.188, 0.22),  # Michigan / N.America data
+    11: (0.685, 0.45),  # New Delhi
+    12: (0.648, 0.452),  # Abu Dhabi
+    13: (0.618, 0.348),  # Saudi Arabia
+    14: (0.845, 0.60),  # Papua
+    15: (0.542, 0.545),  # Addis Ababa
 }
 
 # ---------------------------------------------------------------- counts
@@ -231,15 +265,16 @@ ALL_FIELDS = ([s["field"] for s in LEADS] + [c["field"] for c in CARDS]
 TOTAL_STORIES = len(LEADS) + len(CARDS) + len(BRIEFS)
 REGION_COUNTS = Counter(ALL_REGIONS)
 FIELD_SET = sorted(set(ALL_FIELDS))
-assert TOTAL_STORIES == 26, TOTAL_STORIES
+assert TOTAL_STORIES == 40, TOTAL_STORIES
 assert sum(REGION_COUNTS.values()) == TOTAL_STORIES
 assert len(FIELD_SET) >= 12, FIELD_SET
-assert len(CARDS) == 9 and len(BRIEFS) == 14 and len(LEADS) == 3
-assert sorted(c["pin"] for c in CARDS) == list(range(4, 13))
-assert sorted(PINS) == list(range(1, 13))
+assert len(CARDS) == 12 and len(BRIEFS) == 25 and len(LEADS) == 3
+assert sorted(c["pin"] for c in CARDS) == list(range(4, 16))
+assert sorted(PINS) == list(range(1, 16))
 
 REGION_ORDER = ["E.EUROPE", "W.EUROPE", "E.ASIA", "C.ASIA", "S.ASIA",
-                "SE ASIA", "MIDEAST", "N.AMERICA", "OCEANIA", "GLOBAL"]
+                "SE ASIA", "MIDEAST", "N.AMERICA", "OCEANIA", "AFRICA",
+                "S.AMERICA", "GLOBAL"]
 assert set(REGION_ORDER) == set(REGION_COUNTS), REGION_COUNTS
 
 # ---------------------------------------------------------------- fonts
@@ -451,8 +486,8 @@ def icon_draw(d, kind, x, y, s):
         base = y + s * 0.85
         d.line([x + 6, base, x + s - 6, base], fill=INK, width=2)
         for i, hf in enumerate([0.35, 0.5, 0.42, 0.62]):
-            bx = x + 9 + i * (s - 18) / 4
-            d.rectangle([bx, base - hf * s * 0.7, bx + (s - 18) / 4 - 4, base], fill=GREEN)
+            bx = x + 5 + i * (s - 10) / 4
+            d.rectangle([bx, base - hf * s * 0.7, bx + (s - 10) / 4 - 2, base], fill=GREEN)
         d.line([x + 8, y + s * 0.55, x + s * 0.5, y + s * 0.35, x + s - 10, y + s * 0.18], fill=RED, width=3)
     elif kind == "tent":
         d.rectangle([x, y, x + s, y + s], fill=(200, 215, 230))
@@ -492,6 +527,43 @@ def icon_draw(d, kind, x, y, s):
         d.line([x + s * 0.82, y + s * 0.46, x + s * 0.82, y + s * 0.85], fill=(160, 90, 40), width=5)
         d.line([x + s * 0.08, y + s * 0.85, x + s * 0.92, y + s * 0.85], fill=(160, 90, 40), width=4)
         d.ellipse([x + s * 0.42, y + s * 0.4, x + s * 0.58, y + s * 0.56], fill=PINK)
+
+    elif kind == "f1":
+        d.rectangle([x, y, x + s, y + s], fill=(30, 30, 44))
+        # chequered flag strip
+        for r in range(2):
+            for c in range(6):
+                if (r + c) % 2 == 0:
+                    d.rectangle([x + 4 + c * (s - 8) / 6, y + 4 + r * 7, x + 4 + (c + 1) * (s - 8) / 6, y + 11 + r * 7], fill=(255, 255, 255))
+        # car body + wheels
+        d.polygon([(x + s * 0.1, y + s * 0.68), (x + s * 0.3, y + s * 0.55), (x + s * 0.55, y + s * 0.52),
+                   (x + s * 0.8, y + s * 0.6), (x + s * 0.9, y + s * 0.68)], fill=RED)
+        d.rectangle([x + s * 0.78, y + s * 0.4, x + s * 0.92, y + s * 0.5], fill=RED)
+        d.ellipse([x + s * 0.16, y + s * 0.64, x + s * 0.16 + 12, y + s * 0.64 + 12], fill=(10, 10, 10))
+        d.ellipse([x + s * 0.68, y + s * 0.64, x + s * 0.68 + 12, y + s * 0.64 + 12], fill=(10, 10, 10))
+    elif kind == "ship":
+        d.rectangle([x, y, x + s, y + s], fill=(200, 220, 235))
+        d.polygon([(x + s * 0.12, y + s * 0.62), (x + s * 0.88, y + s * 0.62), (x + s * 0.76, y + s * 0.8),
+                   (x + s * 0.24, y + s * 0.8)], fill=(70, 80, 95))
+        d.rectangle([x + s * 0.3, y + s * 0.42, x + s * 0.55, y + s * 0.62], fill=(100, 112, 130))
+        d.line([x + s * 0.42, y + s * 0.42, x + s * 0.42, y + s * 0.2], fill=(50, 55, 65), width=3)
+        d.rectangle([x, y + s * 0.82, x + s, y + s], fill=(60, 110, 160))
+        d.text((x + s * 0.62, y + s * 0.16), "?", font=font(SERIF, 16), fill=RED)
+    elif kind == "crowd":
+        d.rectangle([x, y, x + s, y + s], fill=(245, 235, 220))
+        for i, fx in enumerate((0.24, 0.5, 0.76)):
+            cx = x + s * fx
+            d.ellipse([cx - 6, y + s * 0.3, cx + 6, y + s * 0.3 + 12], fill=INK)
+            d.rectangle([cx - 7, y + s * 0.52, cx + 7, y + s * 0.85], fill=NAVY if i != 1 else RED)
+        d.line([x + 4, y + s * 0.88, x + s - 4, y + s * 0.88], fill=INK, width=2)
+    elif kind == "parl":
+        d.rectangle([x, y, x + s, y + s], fill=(235, 240, 225))
+        d.polygon([(x + s * 0.1, y + s * 0.34), (x + s * 0.5, y + s * 0.12), (x + s * 0.9, y + s * 0.34)], fill=(120, 90, 40))
+        for i in range(4):
+            cx = x + s * (0.22 + i * 0.19)
+            d.rectangle([cx - 3, y + s * 0.38, cx + 3, y + s * 0.74], fill=(150, 125, 80))
+        d.rectangle([x + s * 0.1, y + s * 0.76, x + s * 0.9, y + s * 0.84], fill=(120, 90, 40))
+        d.rectangle([x + s * 0.44, y + s * 0.16, x + s * 0.56, y + s * 0.26], fill=GREEN)
 
 # ---------------------------------------------------------------- map
 def draw_map(d, x, y, w, h):
@@ -537,7 +609,7 @@ def draw_map(d, x, y, w, h):
         cx, cy = P(fx, fy)
         pin_badge(d, cx, cy, num, r=10)
     f = font(SANSB, 10)
-    text_in_box(d, x + 6, y + h - 16, 200, 14, "PINS MATCH CARD NUMBERS 1-12", f, (220, 230, 245))
+    text_in_box(d, x + 6, y + h - 16, 200, 14, "PINS MATCH CARD NUMBERS 1-15", f, (220, 230, 245))
 
 # ---------------------------------------------------------------- build
 def build():
@@ -559,7 +631,7 @@ def build():
     by = 78
     d.rectangle([M, by, M + CW, by + 24], fill=NAVY)
     banner = (f"{TOTAL_STORIES} STORIES  -  {len(REGION_COUNTS)} REGIONS  -  "
-              f"{len(FIELD_SET)} FIELDS  -  3 LEADS  -  9 CARDS  -  14 BRIEFS")
+              f"{len(FIELD_SET)} FIELDS  -  3 LEADS  -  12 CARDS  -  25 BRIEFS")
     fb = fit(d, banner, SANSB, 15, CW - 20)
     text_in_box(d, M, by, CW, 24, banner, fb, (255, 255, 255), align="center", anchor_mid=True)
 
@@ -621,13 +693,13 @@ def build():
 
     # ---- three lead cards
     ly = uy + 34
-    lead_h = 250
+    lead_h = 214
     lead_w = (CW - 16) / 3
     for i, s in enumerate(LEADS):
         x = M + i * (lead_w + 8)
         d.rectangle([x, ly, x + lead_w, ly + lead_h], fill=CARD, outline=LINE, width=1)
         # scene (top, fixed height; never overlaps text below)
-        sc_h = 70
+        sc_h = 52
         SCENES[s["scene"]](d, x + 6, ly + 6, lead_w - 12, sc_h)
         # pin + kicker + status pill row
         pin_badge(d, x + 17, ly + sc_h + 18, i + 1, r=11)
@@ -644,14 +716,14 @@ def build():
         hy = draw_wrapped(d, x + 8, ly + sc_h + 28, s["headline"], fh, lead_w - 16, INK,
                           leading=int(fh.size * 1.12), max_lines=2)
         # body
-        fbd = font(SANS, 9)
+        fbd = font(SANS, 8)
         byy = draw_wrapped(d, x + 8, hy + 2, s["body"], fbd, lead_w - 16, (40, 40, 44),
-                           leading=11, max_lines=6)
+                           leading=10, max_lines=6)
         assert byy <= ly + lead_h - 34, f"lead {i+1} body overflows card"
         # why it matters
         fwhy = font(SANSB, 9)
         wy = draw_wrapped(d, x + 8, ly + lead_h - 34, "WHY IT MATTERS: " + s["why"], fwhy,
-                          lead_w - 16, NAVY, leading=10, max_lines=2)
+                          lead_w - 16, NAVY, leading=11, max_lines=2)
         assert wy <= ly + lead_h - 12, f"lead {i+1} why overflows"
         # source
         fsrc = font(SANS, 8)
@@ -659,7 +731,7 @@ def build():
 
     # ---- map + how to read + date check row
     my = ly + lead_h + 8
-    map_h = 132
+    map_h = 100
     map_w = 480
     draw_map(d, M, my, map_w, map_h)
     hx = M + map_w + 8
@@ -671,12 +743,12 @@ def build():
     for st, meaning in HOW_TO_READ:
         pill(d, hx + 10, ry, st, STATUS_COLOR[st])
         fm = font(SANS, 9)
-        ry = draw_wrapped(d, hx + 104, ry + 1, meaning, fm, hw - 114, (40, 40, 44), leading=10, max_lines=2)
+        ry = draw_wrapped(d, hx + 104, ry + 1, meaning, fm, hw - 114, (40, 40, 44), leading=11, max_lines=2)
         ry += 2
     assert ry <= my + map_h - 12, "how-to-read overflows"
     fday = font(SANSB, 8)
     text_in_box(d, hx + 10, my + map_h - 12, hw - 20, 10,
-                "Scheduled = expectation, never a result.", fday, GREY)
+                "THU = broke Thu evening, dominating Fri.", fday, GREY)
 
     dx = hx + hw + 8
     dw = CW - map_w - hw - 16
@@ -684,25 +756,25 @@ def build():
     fh5 = font(SERIF, 13)
     text_in_box(d, dx + 10, my + 5, dw - 20, 16, "DATE CHECK", fh5, RED_D)
     fd = font(SANS, 7)
-    yy = my + 22
+    yy = my + 20
     yy = draw_wrapped(d, dx + 10, yy, "Left out - not 4 December:", font(SANSB, 8), dw - 20, INK, leading=9, max_lines=1)
     for item in DATE_CHECK_DROPPED:
-        yy = draw_wrapped(d, dx + 14, yy, "- " + item, fd, dw - 24, (60, 55, 40), leading=8, max_lines=1)
-    yy = draw_wrapped(d, dx + 10, yy + 1, "Not yet known (due today):", font(SANSB, 8), dw - 20, INK, leading=9, max_lines=1)
+        yy = draw_wrapped(d, dx + 14, yy, "- " + item, fd, dw - 24, (60, 55, 40), leading=7, max_lines=1)
+    yy = draw_wrapped(d, dx + 10, yy + 1, "Not yet known (due today):", font(SANSB, 8), dw - 20, INK, leading=8, max_lines=1)
     for item in DATE_CHECK_NOTYET:
-        yy = draw_wrapped(d, dx + 14, yy, "- " + item, fd, dw - 24, (60, 55, 40), leading=8, max_lines=1)
+        yy = draw_wrapped(d, dx + 14, yy, "- " + item, fd, dw - 24, (60, 55, 40), leading=7, max_lines=1)
     assert yy <= my + map_h - 2, "date check overflows"
 
     # ---- supporting cards 3x3
     gy = my + map_h + 8
-    card_h = 80
+    card_h = 68
     card_w = (CW - 16) / 3
     for i, c in enumerate(CARDS):
         col, row = i % 3, i // 3
         x = M + col * (card_w + 8)
         y = gy + row * (card_h + 6)
         d.rectangle([x, y, x + card_w, y + card_h], fill=CARD, outline=LINE, width=1)
-        icon_draw(d, c["icon"], x + 6, y + 6, 34)
+        icon_draw(d, c["icon"], x + 6, y + 5, 26)
         pin_badge(d, x + 52, y + 14, c["pin"], r=9)
         fk = fit(d, c["kicker"], SANSB, 9, card_w - 150)
         text_in_box(d, x + 64, y + 6, card_w - 150, 11, c["kicker"], fk, RED_D)
@@ -712,17 +784,17 @@ def build():
         d.rectangle([x + card_w - twd - 6, y + 5, x + card_w - 6, y + 21], fill=NAVY)
         text_in_box(d, x + card_w - twd - 6, y + 5, twd, 16, c["tag"], ftag, (255, 255, 255),
                     align="center", anchor_mid=True)
-        fh3 = font(SERIF, 11)
-        for sz in range(13, 10, -1):
+        fh3 = font(SERIF, 10)
+        for sz in range(13, 9, -1):
             cand = font(SERIF, sz)
-            if len(wrap(d, c["headline"], cand, card_w - 52)) <= 2:
+            if len(wrap(d, c["headline"], cand, card_w - 70)) <= 2:
                 fh3 = cand
                 break
-        hy = draw_wrapped(d, x + 46, y + 19, c["headline"], fh3, card_w - 52, INK,
-                          leading=12, max_lines=2)
-        assert hy <= y + 44, f"card {c['pin']} headline overflows"
+        hy = draw_wrapped(d, x + 64, y + 18, c["headline"], fh3, card_w - 70, INK,
+                          leading=11, max_lines=2)
+        assert hy <= y + 32, f"card {c['pin']} headline overflows"
         fbd = font(SANS, 8)
-        byy = draw_wrapped(d, x + 6, y + 44, c["body"], fbd, card_w - 12, (40, 40, 44),
+        byy = draw_wrapped(d, x + 6, y + 33, c["body"], fbd, card_w - 12, (40, 40, 44),
                            leading=8, max_lines=3)
         # status + source line
         src = c["status"] + " - " + c["source"]
@@ -731,21 +803,21 @@ def build():
         assert byy <= y + card_h - 10, f"card {c['pin']} body overflows"
 
     # ---- bottom: briefs full width, 4 columns
-    by2 = gy + 3 * card_h + 2 * 6 + 8
+    by2 = gy + 4 * card_h + 3 * 6 + 8
     bot_h = 1024 - by2 - 20
     d.rectangle([M, by2, M + CW, by2 + bot_h], fill=CARD, outline=LINE, width=1)
     fh4 = font(SERIF, 13)
-    text_in_box(d, M + 10, by2 + 4, CW - 20, 16, "THE DAY IN BRIEF - 14 MORE STORIES (status in brackets)", fh4, INK)
-    col_w = (CW - 20 - 3 * 10) / 4
+    text_in_box(d, M + 10, by2 + 4, CW - 20, 16, "THE DAY IN BRIEF - 25 MORE STORIES (status in brackets)", fh4, INK)
+    col_w = (CW - 20 - 4 * 8) / 5
     fb3 = font(SANS, 7)
-    cols = [BRIEFS[0:4], BRIEFS[4:8], BRIEFS[8:11], BRIEFS[11:14]]
+    cols = [BRIEFS[0:5], BRIEFS[5:10], BRIEFS[10:15], BRIEFS[15:20], BRIEFS[20:25]]
     for ci, col in enumerate(cols):
-        bx = M + 10 + ci * (col_w + 10)
+        bx = M + 10 + ci * (col_w + 8)
         yy = by2 + 20
         for st, _rg, _fl, text in col:
             full = f"({st}) {text}"
-            yy = draw_wrapped(d, bx, yy, full, fb3, col_w, (35, 35, 38), leading=8, max_lines=4)
-            yy += 2
+            yy = draw_wrapped(d, bx, yy, full, fb3, col_w, (35, 35, 38), leading=7, max_lines=5)
+            yy += 3
         assert yy <= by2 + bot_h - 2, f"brief column {ci} overflows"
 
     # ---- footer
