@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v5: one 1024x1024 image summing up Friday 4 December 2026 (build5 harvest, 4 Dec morning).
+"""news-image-20261204 v6: one 1024x1024 image summing up Friday 4 December 2026 (build6 harvest, 4 Dec ~09:25 WIB: Kyiv lead sharpened with Thu Obolon strike + 918-drone claim, Duterte ICC brief in, Bitcoin updated).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -51,12 +51,13 @@ LEADS = [
         region="E.EUROPE", field="war", status="CONFIRMED",
         kicker="KYIV, UKRAINE",
         headline="Kyiv mourns: flags half-mast after 3 days of strikes",
-        body=("Friday is Kyiv's day of mourning: flags half-mast, entertainment "
-              "banned (Mayor Klitschko). 13 civilians died in Kyiv on 2-3 Dec; "
-              "33 across Ukraine in 3 days. Wed strikes damaged the German "
-              "embassy and National Opera. No new overnight strike reported "
-              "by 02:45 EET. Thu: Berlin summoned Moscow's envoy and ordered "
-              "urgent IRIS-T missiles for Ukraine."),
+        body=("Friday is Kyiv's day of mourning: flags half-mast. 13 died "
+              "in Kyiv on 2-3 Dec; 33 across Ukraine in 3 days. Thu: a "
+              "strike hit an Obolon shopping centre after the all-clear, "
+              "killing 4; 20 to hospitals. Wed: German embassy, National "
+              "Opera hit. Russia claims 918 Ukrainian drones downed "
+              "overnight; Kyiv quiet by 02:45 EET. Berlin summoned "
+              "Moscow's envoy, ordered IRIS-T missiles."),
         why="A capital grieves in public while the war's air campaign grinds on.",
         source="Kyiv Independent; Kyiv city military administration",
         scene="kyiv",
@@ -182,8 +183,8 @@ BRIEFS = [
      "Eurozone retail sales due 10:00Z, seen +0.2% y/y, after Nov flash inflation eased to 3.7% from 4.0% (Eurostat via OECD Thu)."),
     ("REPORTED", "N.AMERICA", "politics",
      "Epstein Files Transparency Act II reaches Trump's desk: Senate unanimous Wed after House 419-4; survivors could sue DOJ (AP)."),
-    ("REPORTED", "MIDEAST", "humanitarian",
-     "India hands over 11 tonnes of medicines to Lebanon (NewKerala, Fri)."),
+    ("REPORTED", "SE ASIA", "justice",
+     "Duterte ICC trial Day 5 Fri: Nobel laureate Maria Ressa, first prosecution witness, testifies into Fri (Rappler)."),
     ("REPORTED", "E.ASIA", "politics",
      "S. Korea Supreme Court Thu upheld ex-first lady Kim Keon Hee's 5-year bribery sentence; total term now 9 years (Reuters)."),
     ("REPORTED", "S.AMERICA", "diplomacy",
@@ -201,7 +202,7 @@ BRIEFS = [
     ("FORECAST", "SE ASIA", "weather",
      "BMKG Fri siaga rain alert for 8 regions, Aceh to S. Papua; seed 90S may form a cyclone in 24h; seas 1.25-2.5m (BMKG)."),
     ("REPORTED", "GLOBAL", "markets",
-     "Bitcoin $52,648 Fri 01:52Z after Thu $52,000 28-month low; NSA post-quantum warning; $1.8bn liquidations (Finnhub)."),
+     "Bitcoin $52,522 Fri 02:16Z after Thu $52,000 28-month low; NSA post-quantum warning; $2.6bn+ liquidations (Finnhub)."),
 ]
 
 NUMBERS = [
