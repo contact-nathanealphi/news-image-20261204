@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v15: one 1024x1024 image summing up Friday 4 December 2026 (build22 FINAL rebuild, 4 Dec ~17:35 WIB: FP1 final Verstappen 1:26.381; BTC $50,590 at 10:16Z; Sydney cool change in; Abby Choi verdict + ICC P-1100/Alston + 9 Friday-purity swaps; EU retail print not yet propagated, shown as due).
+"""news-image-20261204 v16: one 1024x1024 image summing up Friday 4 December 2026 (build23 Batch F fact-final rebuild, 4 Dec ~18:05 WIB: FP1 final classification verified Verstappen 1:26.381 P1; EU Oct retail actual +0.4% m/m / +0.1% y/y now CONFIRMED and out of NOTYET; BTC $51,308 at 10:52Z; rest of v15 unchanged).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -180,8 +180,8 @@ BRIEFS = [
      "EU ministers Thu set 2027 asylum pool: 30,000 relocations or EUR600m; pledges so far 10,732 + EUR156.6m (Council of EU)."),
     ("REPORTED", "S.ASIA", "humanitarian",
      "Nepal Thu declared 3,915 August-flood missing dead; toll now 5,366. Fri, 100 days on: girls pulled from school (AP; Plan Intl)."),
-    ("SCHEDULED", "W.EUROPE", "economy",
-     "Eurozone Oct retail sales due Fri 10:00Z: consensus +0.4% m/m after Sep -0.7% (Eurostat)."),
+    ("CONFIRMED", "W.EUROPE", "economy",
+     "Eurozone Oct retail sales rose 0.4% m/m Fri (Eurostat), vs +0.4% consensus after Sep -0.7%; 0.1% y/y."),
     ("CONFIRMED", "E.ASIA", "justice",
      "Hong Kong Fri: jury convicts Abby Choi's ex-husband Alex Kwong, his father + brother of her 2023 murder; all jailed for life (AP)."),
     ("REPORTED", "SE ASIA", "justice",
@@ -203,7 +203,7 @@ BRIEFS = [
     ("CONFIRMED", "SE ASIA", "disaster",
      "Singapore Fri: MOM confirms worker, 24, died in Thu Jurong Island silo blast; 5 stable, 1 discharged; biomass work stopped (CNA)."),
     ("REPORTED", "GLOBAL", "markets",
-     "Bitcoin near $50,590 Fri, lowest since Aug 2024, down from over $59,000 Wed; intraday low $50,100 (Finnhub 10:16Z; AP)."),
+     "Bitcoin near $51,308 Fri, lowest since Aug 2024, down from over $59,000 Wed; intraday low $50,100 (Finnhub 10:52Z; AP)."),
 ]
 
 NUMBERS = [
@@ -232,7 +232,6 @@ DATE_CHECK_DROPPED = [
     ]
 DATE_CHECK_NOTYET = [
     "NFP result - 13:30Z today",
-    "EU retail print - due 10:00Z",
     "Chess Game 9 + Bolton sentence - tonight",
     "Mercosur outcome - tonight",
 ]
