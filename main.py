@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204 v10: one 1024x1024 image summing up Friday 4 December 2026 (build10 harvest, 4 Dec ~11:30 WIB: Gaza tent count corrected to 20,000+ with boy drowned; RBI outcome unconfirmed at checkpoint, stays SCHEDULED).
+"""news-image-20261204 v11: one 1024x1024 image summing up Friday 4 December 2026 (build11 harvest, 4 Dec ~11:55 WIB: RBI hikes 50bp to 6%, bigger than the 25bp most expected; Gaza 20,000+ tents from v10 kept).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -197,8 +197,8 @@ BRIEFS = [
      "UAE Wed quit the Sudan Quad, saying its ceasefire-first priorities won no consensus; Khartoum reacted Thu (Reuters)."),
     ("REPORTED", "GLOBAL", "climate",
      "WMO Thu: strongest El Nino since 1950 nears Dec-Jan peak; Pacific +3.6C Dec-Feb, near-100% odds through Mar 2027 (WMO)."),
-    ("SCHEDULED", "S.ASIA", "economy",
-     "RBI due 04:30Z Fri: 25bp hike to 5.75% seen; 50bp risk; inflation over 6% ceiling (Bloomberg)."),
+    ("CONFIRMED", "S.ASIA", "economy",
+     "RBI hikes 50bp to 6% Fri, bigger than 25bp seen; Oct CPI 6.09% over ceiling (BusinessLine)."),
     ("FORECAST", "SE ASIA", "weather",
      "BMKG Fri siaga rain alert for 8 regions, Aceh to S. Papua; seed 90S may form a cyclone in 24h; seas 1.25-2.5m (BMKG)."),
     ("REPORTED", "GLOBAL", "markets",
