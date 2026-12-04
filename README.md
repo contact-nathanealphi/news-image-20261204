@@ -14,7 +14,7 @@ one 1024×1024 image summing up the world news of Friday 4 December 2026.
 `main.py` (Python + Pillow, standard drawing only — no network, no randomness,
 no system clock) draws the whole front page with vector shapes and text:
 
-- 26 stories: 3 leads, 9 supporting cards, 14 one-line briefs, each labelled
+- 40 stories: 3 leads, 12 supporting cards, 25 one-line briefs, each labelled
   CONFIRMED / REPORTED / SCHEDULED / FORECAST, with sources printed in the image.
 - Every story happened or was first reported on 4 December 2026 in some time
   zone, or is scheduled for that day; a DATE CHECK panel lists what was left

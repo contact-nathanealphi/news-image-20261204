@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""news-image-20261204: one 1024x1024 image summing up Friday 4 December 2026.
+"""news-image-20261204 v5: one 1024x1024 image summing up Friday 4 December 2026 (build5 harvest, 4 Dec morning).
 
 Drawn entirely with PIL vector shapes and text. No network, no randomness,
 no system clock: every story below happened or was first reported on
@@ -52,9 +52,11 @@ LEADS = [
         kicker="KYIV, UKRAINE",
         headline="Kyiv mourns: flags half-mast after 3 days of strikes",
         body=("Friday is Kyiv's day of mourning: flags half-mast, entertainment "
-              "banned (Mayor Klitschko). 13 civilians died in attacks of 2-3 Dec; "
-              "Oazis mall (3 Dec): 5 dead, 29 injured. No new overnight strike "
-              "reported by 02:45 EET. Thu: Berlin summoned Moscow's envoy."),
+              "banned (Mayor Klitschko). 13 civilians died in Kyiv on 2-3 Dec; "
+              "33 across Ukraine in 3 days. Wed strikes damaged the German "
+              "embassy and National Opera. No new overnight strike reported "
+              "by 02:45 EET. Thu: Berlin summoned Moscow's envoy and ordered "
+              "urgent IRIS-T missiles for Ukraine."),
         why="A capital grieves in public while the war's air campaign grinds on.",
         source="Kyiv Independent; Kyiv city military administration",
         scene="kyiv",
@@ -87,15 +89,15 @@ LEADS = [
 
 CARDS = [
     dict(pin=4, region="OCEANIA", field="weather", status="CONFIRMED",
-         kicker="SYDNEY", tag="35C",
-         headline="Extreme heatwave warning",
-         body="Warning until 14:23 AEDT Friday. 35C observed late morning; high 38C forecast; UV index extreme (11).",
-         source="BOM warning via weather.com", icon="sun"),
-    dict(pin=5, region="SE ASIA", field="weather", status="FORECAST",
-         kicker="INDONESIA", tag="8 REGIONS",
-         headline="BMKG: 8 regions on rain alert",
-         body="Siaga alert: Aceh, N. Sumatra, E. Java, NTT, W. & C. Kalimantan, N. Sulawesi, S. Papua. Seed 90S may form a cyclone in 24h; seas 1.25-2.5m.",
-         source="BMKG via Arina.id", icon="rain"),
+         kicker="SYDNEY", tag="39-41C",
+         headline="Warmest night in a decade",
+         body="Overnight low 25.5C, warmest since 2017. City passed 36C by 11am AEDT, west 38C+; city 39C, west 40-41C forecast. Extreme heatwave warning; total fire ban Friday.",
+         source="BOM; Weatherzone, Fri", icon="sun"),
+    dict(pin=5, region="SE ASIA", field="humanitarian", status="REPORTED",
+         kicker="SUMATRA - THU COUNT, FRI SEARCH", tag="770 DEAD",
+         headline="Sumatra floods: 770 dead",
+         body="BNPB Thu validated 770 dead, 463 missing in Aceh + N. & W. Sumatra (50 districts); ~1.1m displaced. Search continues Fri; regional toll tops 1,300 with Sri Lanka + Thailand.",
+         source="BNPB Thu briefing; Xinhua", icon="rain"),
     dict(pin=6, region="C.ASIA", field="sport", status="SCHEDULED",
          kicker="GENEVA - CHESS", tag="5-3",
          headline="Chess Game 9 today 14:00Z",
@@ -108,13 +110,13 @@ CARDS = [
          source="Market feeds; Peter Lewis briefing", icon="chart"),
     dict(pin=8, region="MIDEAST", field="humanitarian", status="REPORTED",
          kicker="GAZA", tag="3,100 TENTS",
-         headline="Storm intensifies over Gaza",
-         body="Arrived Wed 2 Dec, since intensified. Al Mezan: 3,100+ tents flooded/damaged; 558 distress calls answered (18%); 67 sites damaged, 4,902 families affected.",
-         source="Al Mezan Center; Ministry of Social Development", icon="tent"),
+         headline="Gaza storm; 500 troops readied",
+         body="Storm since Wed: 3,100+ tents flooded/damaged, 4,902 families affected (Al Mezan). Thu: US-led force says 500 troops could deploy to Rafah within 60 days.",
+         source="Al Mezan Center; Reuters Thu", icon="tent"),
     dict(pin=9, region="W.EUROPE", field="transport", status="REPORTED",
          kicker="ITALY - GENERAL STRIKE", tag="ALL DAY",
          headline="Italy stops for strike day",
-         body="Grassroots unions' 24-hour general strike runs all Friday: air transport 00:00-23:59, rail out since Thu 21:00. Only 49 ENAC-guaranteed flights protected; ~70,000 air passengers at risk.",
+         body="24-hour general strike all Friday: rail out Thu 21:00-Fri 21:00, air staff 00:00-23:59. Flights protected only 07:00-10:00 + 18:00-21:00; 49 ENAC flights guaranteed.",
          source="ENAC; ministry strike calendar", icon="crowd"),
     dict(pin=10, region="N.AMERICA", field="economy", status="SCHEDULED",
          kicker="CANADA / USA DATA", tag="13:30Z",
@@ -134,8 +136,8 @@ CARDS = [
     dict(pin=13, region="MIDEAST", field="war", status="REPORTED",
          kicker="SAUDI BASE - THU, DISPUTED FRI", tag="4 DEAD",
          headline="Syria navy chief killed",
-         body="Brig. Gen. Mohammed al-Saud + 3 officers died Thu at a Saudi naval base. Officially a training accident; officials tell AP/Reuters it was a Houthi strike. Joint probe opened.",
-         source="Reuters; AP, 3 Dec", icon="ship"),
+         body="Brig. Gen. Mohammed al-Saud + 3 officers died Thu at a Saudi base. Officially a training accident; AP/Reuters officials say Houthi strike. Wed: Saudi urged UN terrorist label; Russia warned against it.",
+         source="Reuters; AP; Al Jazeera", icon="ship"),
     dict(pin=14, region="SE ASIA", field="humanitarian", status="REPORTED",
          kicker="PAPUA, INDONESIA", tag="38+ DEAD",
          headline="Papua toll disputed",
@@ -163,21 +165,21 @@ BRIEFS = [
     ("CONFIRMED", "E.EUROPE", "war",
      "At least 33 civilians killed across Ukraine over 3 days of attacks (officials via situ.news)."),
     ("REPORTED", "E.EUROPE", "diplomacy",
-     "Russia summoned French + British ambassadors Thu over a purported Macron-Burnham call transcript (EU Issue, reported Fri)."),
-    ("FORECAST", "S.ASIA", "weather",
-     "IMD: dense fog in north & northeast India; heavy rain Tamil Nadu, Puducherry, Karaikal (IMD)."),
+     "Russia summoned French + British ambassadors Thu over a purported Macron-Burnham call transcript (reported Fri)."),
+    ("SCHEDULED", "N.AMERICA", "tech",
+     "Trump due Fri in Phoenix to break ground on TSMC Phase 5: $265bn US chip programme, 21,000 jobs (AP)."),
     ("REPORTED", "MIDEAST", "energy",
-     "Hormuz mine claims continue into Friday: Iran says tankers hit mines on the southern route; CENTCOM says main routes clear, no ship named or independently confirmed (Reuters/Fars)."),
-    ("REPORTED", "S.ASIA", "diplomacy",
-     "India-Bangladesh 6th Joint Boundary Conference under way in New Delhi (Jagran Josh)."),
+     "Hormuz mine claims continue Fri: Iran says tankers hit mines; CENTCOM says main routes clear, no ship confirmed (Reuters/Fars)."),
+    ("REPORTED", "S.ASIA", "politics",
+     "India Parliament Thu completed delimitation + women's bills (Rajya Sabha 177-65); Lok Sabha ceiling 850 (Hindu BusinessLine)."),
     ("REPORTED", "SE ASIA", "war",
      "Cambodia PM Hun Manet Wed ordered probe + rescue: citizens allegedly duped into fighting for Russia in Ukraine; video unverified (AP)."),
-    ("REPORTED", "S.ASIA", "health",
-     "15 die after spurious liquor in Odisha, reported Fri (The Hindu)."),
+    ("REPORTED", "MIDEAST", "disaster",
+     "M5.5 quake Thu struck Corum, Turkey, shaking Ankara; no deaths, houses damaged. Aftershocks warned Fri (AFAD)."),
     ("REPORTED", "S.ASIA", "humanitarian",
      "Nepal Thu declared 3,915 August-flood missing dead; toll now 5,366. Fri, 100 days on: girls pulled from school (AP; Plan Intl)."),
     ("SCHEDULED", "W.EUROPE", "economy",
-     "Eurozone retail sales due 10:00Z, seen +0.2% y/y; Italy month-on-month also due today (economic calendar)."),
+     "Eurozone retail sales due 10:00Z, seen +0.2% y/y, after Nov flash inflation eased to 3.7% from 4.0% (Eurostat via OECD Thu)."),
     ("REPORTED", "N.AMERICA", "politics",
      "Epstein Files Transparency Act II reaches Trump's desk: Senate unanimous Wed after House 419-4; survivors could sue DOJ (AP)."),
     ("REPORTED", "MIDEAST", "humanitarian",
@@ -190,16 +192,16 @@ BRIEFS = [
      "WhatsApp resists India SIM-binding rules; Dec 31 deadline; 500m+ users (Reuters)."),
     ("REPORTED", "AFRICA", "humanitarian",
      "UN chief appeals for $2.8bn against Horn of Africa famine risk (Jagran Josh, Fri)."),
-    ("REPORTED", "AFRICA", "business",
-     "Vodafone secures EUR433m EU/EIB funding for mobile + broadband in five African countries (Kenya News, Fri)."),
+    ("REPORTED", "AFRICA", "diplomacy",
+     "UAE Wed quit the Sudan Quad, saying its ceasefire-first priorities won no consensus; Khartoum reacted Thu (Reuters)."),
     ("REPORTED", "GLOBAL", "climate",
      "WMO Thu: strongest El Nino since 1950 nears Dec-Jan peak; Pacific +3.6C Dec-Feb, near-100% odds through Mar 2027 (WMO)."),
     ("REPORTED", "S.ASIA", "economy",
      "ADB approves $350m package for modern, inclusive education in Bangladesh (Jagran Josh, Fri)."),
-    ("REPORTED", "S.ASIA", "economy",
-     "India's private-sector growth fastest in five months in November (Friday briefing)."),
+    ("FORECAST", "SE ASIA", "weather",
+     "BMKG Fri siaga rain alert for 8 regions, Aceh to S. Papua; seed 90S may form a cyclone in 24h; seas 1.25-2.5m (BMKG)."),
     ("REPORTED", "GLOBAL", "markets",
-     "Bitcoin ~$53,000 early Fri after Thu 2-year low near $50,700: NSA post-quantum warning stokes AI-crypto fears (CoinDesk)."),
+     "Bitcoin $52,648 Fri 01:52Z after Thu $52,000 28-month low; NSA post-quantum warning; $1.8bn liquidations (Finnhub)."),
 ]
 
 NUMBERS = [
@@ -207,7 +209,7 @@ NUMBERS = [
     ('DAWN', 'KIM CROSSES\nBORDER HOME'),
     ('+86-92K', 'US PAYROLLS\nEXPECTED'),
     ('5,366', 'NEPAL FLOOD\nTOLL NOW'),
-    ('38+', 'PAPUA TOLL\nDISPUTED'),
+    ('770', 'SUMATRA FLOOD\nDEAD (THU)'),
     ('3,100', 'GAZA TENTS\nFLOODED'),
 ]
 
@@ -221,7 +223,7 @@ UTC_STRIP = [
 ]
 
 DATE_CHECK_DROPPED = [
-    "India delimitation bills - 3 Dec",
+    "Sumatra floods began late Nov - Thu toll is news",
     "Oazis mall strike itself - 3 Dec",
     "Xi-Kim talks 1 Dec; Hasina vow 1 Dec",
     "Sudan Kalogi strikes - documented before 4 Dec",
