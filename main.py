@@ -157,8 +157,8 @@ LEADS = [
             "wounded, incl. two 16-year-olds."
         ),
         "why": (
-            "Ukraine struck back Dec 3\u20134: Sverdlov explosives plant, "
-            "GRAU arsenal at Dzerzhinsk, Temryuk port (officials/OSINT)."
+            "Ukraine struck back Dec 3\u20134: Sverdlov explosives plant "
+            "at Dzerzhinsk, GRAU arsenal, Temryuk port (officials/OSINT)."
         ),
         "source": "Kyiv City Prosecutor's Office; Reuters",
         "status": "OFFICIAL",
@@ -190,7 +190,7 @@ LEADS = [
         ),
         "why": (
             "Nasdaq fell 2.37% to 24,186.78, S&P 500 1.47% to 7,297.07; "
-            "10-yr yield slipped below 5%. Markets price 94.6% odds of "
+            "10-yr yield eased to 5.02%. Markets price 94.6% odds of "
             "25bp Fed hike Dec 9 (CME FedWatch, Fri 15:00 UTC)."
         ),
         "source": "BLS; AP Closing Bell; CME FedWatch",
@@ -233,7 +233,7 @@ CARDS = [
             "Sydney Airport/Richmond hit 41.7\u00b0C Fri, Observatory Hill "
             "40.3\u00b0C (BOM), 8\u201312\u00b0C above Dec averages, total fire "
             "bans. Records: Jervis Bay 37\u00b0C, Green Cape 36.6\u00b0C. "
-            "BOM warns strongest El Ni\u00f1o heat in 70 yrs."
+            "BOM: El Ni\u00f1o among strongest in 70 yrs."
         ),
         "source": "Bureau of Meteorology",
         "status": "OFFICIAL",
@@ -345,8 +345,8 @@ BRIEFS = [
      "dispute.", "Reuters; Mercosur", None),
     (18, "South America", "SOUTH AMERICA \u2022 VENEZUELA",
      "Gonz\u00e1lez landed Maiquet\u00eda Thu local (01:16Z Fri), ending "
-     "27 months' exile in Spain; greeted by Machado, safe passage "
-     "despite warrant.", "AP", None),
+     "27 months' exile in Spain; greeted by Machado; warrant "
+     "still on books.", "AP", None),
     (19, "North America", "NORTH AMERICA \u2022 CUBA",
      "Leaflets dropped over Havana Fri for free elections/speech; "
      "Cuban jet flew 10:55. D\u00edaz-Canel: 'counter-revolutionary "
@@ -418,17 +418,17 @@ NUMBERS = [
 TIMELINE_ITEMS = (
     "01:16 Gonz\u00e1lez lands (UTC) \u2022 01:57 Sydney 41.7\u00b0 "
     "\u2022 13:30 US payrolls \u22126k \u2022 15:00 Michigan 55.7 \u2022 15:55 "
-    "Havana leaflets \u2022 Fri evening Kyiv missiles kill 2 \u2022 19:45 "
+    "Havana jet \u2022 Fri evening Kyiv missiles kill 2 \u2022 19:45 "
     "Bologna 1\u20130 Roma \u2022 21:00 Wall Street close \u2022 21:45 "
     "Nvidia NT 10-Q filed"
 )
 
 DATE_CHECK = (
-    "Ressa out Thu 3 Dec \u2022 ECB Thu \u2022 WMO El Ni\u00f1o Thu "
+    "Ressa out Thu 3 Dec \u2022 ECB study Thu \u2022 WMO El Ni\u00f1o Thu "
     "\u2022 Senegal boat 1 Dec \u2022 DR Congo Ebola 29 Nov "
     "\u2022 UN Horn appeal 2 Dec \u2022 Brentford\u2013Arsenal, "
-    "Barcelona\u2013Atl\u00e9tico Wed/Thu \u2022 F1 qual Sat 5 Dec "
-    "\u2022 Gambia votes Sat 5 Dec \u2022 Riyadh missile destroyed Sat "
+    "Barcelona\u2013Atl\u00e9tico Wed \u2022 F1 qual Sat 5 Dec "
+    "\u2022 Gambia Sat 5 Dec \u2022 Riyadh missile Sat "
     "\u2022 Chess G10 Sun 6 Dec \u2022 Fed Dec 9 \u2022 "
     "Nvidia 10-Q deadline Dec 9 \u2022 Sara verdict Dec 17 \u2022 "
     "ICC resumes Dec 7"
@@ -612,9 +612,9 @@ def draw_scene_sydney(draw, x, y, w, h):
     draw.ellipse([tx - 3, y + h - 30, tx + 19, y + h - 8], fill=RED)
     fnt = font("bold", 15)
     label = "41.7\u00b0C"
-    lx = x + w // 2 - 46
-    ly = y + h // 2 - 12
     tw = int(text_w(draw, label, fnt))
+    lx = x + w - 92 - tw - 16
+    ly = y + 10
     draw.rounded_rectangle([lx - 5, ly - 2, lx + tw + 5, ly + 20],
                            radius=5, fill=(255, 246, 220))
     draw.text((lx, ly), label, font=fnt, fill=(150, 40, 20))
@@ -760,8 +760,11 @@ def draw_scene_rbi(draw, x, y, w, h):
         if label:
             fnt = font("bold", 11)
             tw = text_w(draw, label, fnt)
-            lx = x2 - tw - 2 if frac == 0.0 else x2 - tw // 2
-            draw.text((lx, y2 - 15), label, font=fnt,
+            if frac == 0.0:
+                lx, ly = x2 - tw - 2, y2 - 15
+            else:
+                lx, ly = x2 + 4, y2 - 9
+            draw.text((lx, ly), label, font=fnt,
                       fill=RED if frac else NAVY)
     ang = math.radians(180 + 0.92 * 180)
     nx = cx + int((r - 12) * math.cos(ang))
