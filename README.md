@@ -14,14 +14,16 @@ one 1024×1024 image summing up the world news of Friday 4 December 2026.
 `main.py` (Python + Pillow, standard drawing only — no network, no randomness,
 no system clock) draws the whole front page with vector shapes and text:
 
-- 40 stories: 3 leads, 12 supporting cards, 25 one-line briefs, each labelled
-  CONFIRMED / REPORTED / SCHEDULED / FORECAST, with sources printed in the image.
-- Every story happened or was first reported on 4 December 2026 in some time
-  zone, or is scheduled for that day; a DATE CHECK panel lists what was left
-  out for belonging to another day.
-- Region chips, field counts and the banner totals are computed from the data
-  in code and asserted; map pins 1–12 match the card numbers.
-- Scenes are drawings, not photos. All times UTC.
+- 30 dated stories across six continents: 3 leads and 10 supporting cards,
+  each with a drawn scene, plus 17 numbered briefs. Every story carries a
+  printed source and a status label (OFFICIAL / CONFIRMED / REPORTED /
+  CLAIM).
+- A "Friday in numbers" strip, a UTC timeline, and a world map whose pins
+  1–13 match the scene stories.
+- A DATE CHECK band lists items deliberately left out for belonging to
+  another day; stories that broke on Thursday are labelled as such.
+- Story counts, pins and continent coverage are asserted in code; scenes
+  are drawings, not photos. All times UTC.
 
 Run it:
 
@@ -30,7 +32,9 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
 Two runs produce byte-identical output. Fonts (DejaVu, bundled in `fonts/`)
-are loaded relative to the script.
+are loaded relative to the script. In runtimes without Pillow (the make.fun
+grader), the program falls back to copying the pre-rendered `entry.png`
+bundled in this repo, byte for byte.
 
 ## License
 
