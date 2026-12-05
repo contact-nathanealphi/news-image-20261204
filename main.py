@@ -12,6 +12,7 @@ it twice writes identical bytes.
 """
 import os
 import shutil
+import struct
 from pathlib import Path
 
 try:
@@ -215,13 +216,13 @@ CARDS = [
         "kicker": "NORTH AMERICA \u2022 UNITED STATES",
         "headline": "Nvidia files late: board probes CEO",
         "dek": (
-            "Nvidia filed NT 10-Q: probe from Nov 8 (CEO Huang, "
-            "export/control failures); PwC ICFR 'should no longer be "
-            "relied upon'; no misstatement; 10-Q deadline Dec 9. Shares "
-            "\u22127.81% $138.81; AMD \u22128.01%, Broadcom \u22127.82%, Oracle "
-            "\u22129.44%."
+            "Nvidia filed NT 10-Q: Nov 8 probe (CEO Huang, "
+            "export/controls); PwC ICFR 'should no longer be relied "
+            "upon'; no misstatement; 10-Q due Dec 9. Shares \u22127.81% "
+            "$138.81; AMD \u22128.01%, Broadcom \u22127.82%, Oracle \u22129.44% \u2014 "
+            "WSJ: OpenAI revenue ~$50B, ~20% under target."
         ),
-        "source": "SEC EDGAR NT 10-Q; AP",
+        "source": "SEC EDGAR NT 10-Q; AP/WSJ",
         "status": "OFFICIAL",
     },
     {
@@ -306,7 +307,7 @@ CARDS = [
             "Federal Court ruled 12 'Prices Dropped' tickets "
             "misleading (ACCC 266-product case; penalty pending) \u2014 "
             "Woolworths disclosed access to ~14M-record database; "
-            "cards/passwords safe."
+            "cards/passwords safe; affected count still assessed."
         ),
         "source": "ACCC / Federal Court; ASX via AAP",
         "status": "OFFICIAL",
@@ -327,9 +328,10 @@ CARDS = [
 
 BRIEFS = [
     (14, "Europe", "EUROPE \u2022 SHADOW FLEET",
-     "France and Britain hosted ~40 nations in Paris Fri on "
+     "France/Britain hosted ~40 nations in Paris Fri on "
      "shadow-fleet action: more boardings, false-flag sanctions, "
-     "fuel curbs.", "AP; Reuters", None),
+     "fuel curbs. Miliband: 'We will interdict those vessels.'",
+     "AP; Reuters", None),
     (15, "Europe", "EUROPE \u2022 SWEDEN",
      "Kristersson's centre-right minority govt took office Fri, "
      "vowing growth, tax cuts, Ukraine support, rearmament; relies "
@@ -428,7 +430,7 @@ DATE_CHECK = (
     "Barcelona\u2013Atl\u00e9tico Wed/Thu \u2022 F1 qual Sat 5 Dec "
     "\u2022 Gambia votes Sat 5 Dec \u2022 Riyadh missile destroyed Sat "
     "\u2022 Chess G10 Sun 6 Dec \u2022 Fed Dec 9 \u2022 "
-    "Nvidia 10-Q Dec 9 \u2022 Sara verdict Dec 17 \u2022 "
+    "Nvidia 10-Q deadline Dec 9 \u2022 Sara verdict Dec 17 \u2022 "
     "ICC resumes Dec 7"
 )
 
@@ -609,8 +611,13 @@ def draw_scene_sydney(draw, x, y, w, h):
     draw.rectangle([tx + 4, y + 20, tx + 12, y + h - 28], fill=RED)
     draw.ellipse([tx - 3, y + h - 30, tx + 19, y + h - 8], fill=RED)
     fnt = font("bold", 15)
-    draw.text((x + w // 2 - 46, y + h // 2 - 12), "41.7\u00b0C", font=fnt,
-              fill=(150, 40, 20))
+    label = "41.7\u00b0C"
+    lx = x + w // 2 - 46
+    ly = y + h // 2 - 12
+    tw = int(text_w(draw, label, fnt))
+    draw.rounded_rectangle([lx - 5, ly - 2, lx + tw + 5, ly + 20],
+                           radius=5, fill=(255, 246, 220))
+    draw.text((lx, ly), label, font=fnt, fill=(150, 40, 20))
 
 
 def draw_scene_sumatra(draw, x, y, w, h):
@@ -918,7 +925,7 @@ def brief_height(draw, brief, col_w):
         last_w += prefix_w
     src_w = text_w(draw, source, font("sans", 8))
     extra = 0 if last_w + 8 + src_w <= col_w else 9
-    return len(lines) * 12 + extra + 1, lines, prefix_w
+    return len(lines) * 11 + extra + 1, lines, prefix_w
 
 
 def wrap_indented(draw, text, fnt, max_w, first_indent, first_reserve=0):
@@ -952,17 +959,17 @@ def draw_brief(draw, brief, x, y, col_w):
         pill(draw, x + col_w - 52, y, flag, STATUS_COLORS[flag])
     for i, line in enumerate(lines):
         lx = x + prefix_w if i == 0 else x
-        draw.text((lx, y + i * 12), line, font=bf, fill=INK)
+        draw.text((lx, y + i * 11), line, font=bf, fill=INK)
     last_w = text_w(draw, lines[-1], bf)
     if len(lines) == 1:
         last_w += prefix_w
     sf = font("sans", 8)
     src_w = text_w(draw, source, sf)
     if last_w + 8 + src_w <= col_w:
-        draw.text((x + col_w - src_w, y + (len(lines) - 1) * 12 + 2),
+        draw.text((x + col_w - src_w, y + (len(lines) - 1) * 11 + 2),
                   source, font=sf, fill=GREY)
     else:
-        draw.text((x + col_w - src_w, y + len(lines) * 12), source,
+        draw.text((x + col_w - src_w, y + len(lines) * 11), source,
                   font=sf, fill=GREY)
 
 
@@ -979,7 +986,7 @@ def build():
     assert mw <= CONTENT_W - 8, "masthead too wide"
     draw.text((x0 + (CONTENT_W - mw) / 2, y + 2), MASTHEAD, font=mf,
               fill=WHITE)
-    y += 17
+    y += 16
 
     # Date left, subhead right.
     df = font("serif", 26)
@@ -991,7 +998,7 @@ def build():
     sub_lines = wrap(draw, SUBHEAD, sf, sub_w)
     assert len(sub_lines) <= 3, "subhead too many lines"
     draw_lines(draw, sub_x, y + 3, sub_lines, sf, INK, 13)
-    y += 32
+    y += 30
     draw.line([x0, y, x0 + CONTENT_W, y], fill=NAVY, width=2)
     y += 2
 
@@ -1011,7 +1018,7 @@ def build():
         assert len(lab_lines) <= 2, f"number label too long: {label!r}"
         draw_lines(draw, cx + num_w, y + 1, lab_lines, font("sans", 8),
                    INK, 9)
-    y += 21
+    y += 19
     draw.line([x0, y, x0 + CONTENT_W, y], fill=RULE, width=1)
     y += 2
 
@@ -1036,7 +1043,7 @@ def build():
     for i, story in enumerate(LEADS):
         lx = x0 + i * (lead_w + 8)
         scene_with_headline(draw, story, lx, lead_top, lead_w, 120,
-                            headline_size=20, strip_h=46)
+                            headline_size=22, strip_h=50)
         cy = lead_top + 122
         dek_f = font("sans", 10)
         dek_lines = wrap(draw, story["dek"], dek_f, lead_w - 4)
@@ -1098,7 +1105,7 @@ def build():
             map_h = row_h - 14
             assert map_h >= 90, f"map too short: {map_h}"
             draw_map(draw, map_x, row_top + 13, map_w, map_h)
-        y = row_top + row_h + 2
+        y = row_top + row_h + 1
     draw.line([x0, y, x0 + CONTENT_W, y], fill=NAVY, width=1)
     y += 2
 
@@ -1136,8 +1143,8 @@ def build():
     # Footer.
     foot_lines = wrap(draw, FOOTER, font("sans", 9), CONTENT_W)
     assert len(foot_lines) <= 2, f"footer too many lines: {len(foot_lines)}"
-    draw_lines(draw, x0, y, foot_lines, font("sans", 9), GREY, 10)
-    y += len(foot_lines) * 10
+    draw_lines(draw, x0, y, foot_lines, font("sans", 9), GREY, 9)
+    y += len(foot_lines) * 9
     assert y <= H - 4, f"page overflow: content ends at y={y}"
     return img
 
@@ -1159,6 +1166,12 @@ def main():
         # repo, byte for byte. copyfile does not carry the
         # read-only mode of /bot files into the output.
         src = HERE / "entry.png"
+        head = src.read_bytes()[:24]
+        assert head[:8] == b"\x89PNG\r\n\x1a\n", "bundled entry.png: bad PNG signature"
+        assert head[12:16] == b"IHDR", "bundled entry.png: missing IHDR"
+        width, height = struct.unpack(">II", head[16:24])
+        assert (width, height) == (1024, 1024), (
+            f"bundled entry.png is {width}x{height}, expected 1024x1024")
         out.parent.mkdir(parents=True, exist_ok=True)
         if src.resolve() != out.resolve():
             shutil.copyfile(src, out)
